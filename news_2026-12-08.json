@@ -1,14 +1,15 @@
 [
   {
-    "source": "Fierce Biotech",
+    "source": "Brand: Function Health",
     "source_type": "rss",
-    "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
-    "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-    "summary": "JeYou Pharmaceuticals has secured 1.7 billion yuan ($255 million) in a series B financing round, marking the Shanghai biopharma's second raise of the year.",
-    "published": null,
+    "title": "Legion Health Raises $17 Million Series A, Plans Utah AI Prescription Renewal Pilot - citybiz",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXdaNEYta2dsTlhVeENsbmd2cGprVl9jMUF3eEVDcVlfWUVWMTNDQjdPekdNNno4a29iTFl2cURZckRBV3liUlpRY29IckdDcGYwd2VRRXVyRlQ0MXQ2OXFMRGhHM2stUVFoVm95R0NBaWRXRWJZeVVNTDBIaWJLVjRCd2o4WVNabktUT0I4S2lQQk9zZkhuV0VOanVVME0zb29oU3RzTXVVTnVSNGlsdlBJU2NFbjBVLUpoTQ?oc=5",
+    "summary": "Legion Health Raises $17 Million Series A, Plans Utah AI Prescription Renewal Pilot citybiz",
+    "published": "2026-12-02T15:46:39+00:00",
+    "brand": "Function Health",
     "score": 6,
     "matched": [
-      "Series B",
+      "Series A",
       "raises"
     ]
   },
@@ -26,20 +27,6 @@
     ]
   },
   {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "Whoop CEO Will Ahmed on Motra acquisition, wearable competition and IPO plans - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVpFUjNreUY2UDgzdHlZTEhzckllM0NYdE9PekR0SENSZVdmTVJDbWpTY1dqMzJsb3hWanFURXdOUnM5d1laQ2xSVHVJbEw5bDBBZGd3ZHVsc0dwazJGQnc3NnM1MWdubTZGSHZtb0JCaDN4SVpoUktTSGM5VzZ0ZTgyZE1oRklFWFZIZTZpaHhDRm95Q2FRV1NWSmVXQjdlTVk1UGprOExKUS1Mb2RhYWtlMjZMWFYyNGVB?oc=5",
-    "summary": "Whoop CEO Will Ahmed on Motra acquisition, wearable competition and IPO plans CNBC",
-    "published": "2026-12-01T12:47:00+00:00",
-    "brand": "Whoop",
-    "score": 5,
-    "matched": [
-      "acquisition",
-      "Whoop"
-    ]
-  },
-  {
     "source": "Brand: Superpower",
     "source_type": "rss",
     "title": "OpenAI researchers deny Shkreli\u2019s claim of a major computing breakthrough - Superpower Daily",
@@ -54,32 +41,18 @@
     ]
   },
   {
-    "source": "Brand: Function Health",
+    "source": "Brand: InsideTracker",
     "source_type": "rss",
     "title": "\ud83e\uddec Longevity Concierge Intelligence Systems Market Hits New High | Major Giants InsideTracker , Lifeforce , Biograph - openPR.com",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalZwX0NzdVM3N2xJUlNpVFdsOXJkLUZObXFyc01yaHFwQk5TaWFTaGl1Q095RmtWeVB2SHdMNHZBSXdSWjg5X0RDTmkwX0Q0bFlEN08tMlJ5b2l5TW1sdnVLakRRdGVrWndQcEhfRUpjTjdfOUdFbWl3NnJaMUQ0dnRhZkkyS3ZMakhCZTR6bUs5SEx0aDFR?oc=5",
     "summary": "\ud83e\uddec Longevity Concierge Intelligence Systems Market Hits New High | Major Giants InsideTracker , Lifeforce , Biograph openPR.com",
     "published": "2026-12-07T23:31:20+00:00",
-    "brand": "Function Health",
+    "brand": "InsideTracker",
     "score": 5,
     "matched": [
       "longevity",
       "InsideTracker",
       "Lifeforce"
-    ]
-  },
-  {
-    "source": "Brand: Superpower",
-    "source_type": "rss",
-    "title": "Interview: John Leguizamo on Why Loyalty Is Eumaeus\u2019 Superpower in \u2018The Odyssey\u2019 - The Movie Buff",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZ29XcDhfU19lNF9nV2pxd0ZuYWIycHpPRlNkeGU0QVUwRVB2RngzZDZycGxITGlpUXh1NlJPNkVzM1FBY1JjWktTSXRmWVR6WTVOenprbmREdU9obDBLSUhaU3dLSE1OLThhSDI3U29aRXVYTS1UOVlKVXdWdlk?oc=5",
-    "summary": "Interview: John Leguizamo on Why Loyalty Is Eumaeus\u2019 Superpower in \u2018The Odyssey\u2019 The Movie Buff",
-    "published": "2026-12-04T01:12:36+00:00",
-    "brand": "Superpower",
-    "score": 4,
-    "matched": [
-      "Superpower",
-      "Loyal"
     ]
   },
   {
@@ -94,66 +67,6 @@
     "matched": [
       "Whoop",
       "Oura"
-    ]
-  },
-  {
-    "source": "Fierce Biotech",
-    "source_type": "rss",
-    "title": "Denali's enzyme replacement therapy scales pivotal Sanfilippo test to climb closer to FDA filing",
-    "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing",
-    "summary": "A pivotal study of Denali Therapeutics\u2019 Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year.",
-    "published": null,
-    "score": 3,
-    "matched": [
-      "FDA approval"
-    ]
-  },
-  {
-    "source": "Fierce Biotech",
-    "source_type": "rss",
-    "title": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head",
-    "url": "https://www.fiercebiotech.com/biotech/lillys-retatrutide-bests-zepbound-weight-loss-late-stage-head-head",
-    "summary": "Eli Lilly has outdone itself with the latest phase 3 weight loss data showing the triple hormone receptor agonist retatrutide topped its own obesity blockbuster Zepbound in a head-to-head study.",
-    "published": null,
-    "score": 3,
-    "matched": [
-      "Phase 3"
-    ]
-  },
-  {
-    "source": "Fierce Biotech",
-    "source_type": "rss",
-    "title": "China\u2019s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer\u2019s Padcev",
-    "url": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
-    "summary": "Two phase 3 trials of Mabwell\u2019s Nectin-4-directed antibody-drug conjugate have hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer\u2019s Padcev.",
-    "published": null,
-    "score": 3,
-    "matched": [
-      "Phase 3"
-    ]
-  },
-  {
-    "source": "Fierce Biotech",
-    "source_type": "rss",
-    "title": "FDA approves Boston Scientific\u2019s coronary disease device",
-    "url": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
-    "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
-    "published": null,
-    "score": 3,
-    "matched": [
-      "FDA approval"
-    ]
-  },
-  {
-    "source": "Fierce Biotech",
-    "source_type": "rss",
-    "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
-    "url": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
-    "summary": "Biogen\u2019s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
-    "published": null,
-    "score": 3,
-    "matched": [
-      "Phase 3"
     ]
   },
   {
@@ -235,6 +148,34 @@
     ]
   },
   {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "America wants to be a superpower on the cheap. It can't | Opinion - Yahoo News Canada",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2VzWVYybEVLMk5acXpsQ2x1bWdOSGpmX0NZQUNzVV9DMTRmY2lwLUdRUms2WWZGNEdoNjc3ei16SUlMZ0RaQ2g2YWEwTE1Wc2kxU0ZZQXRVOGp1X1lHYWI1TkptQ1B2NUE1WXJQMmE1cFlKN1g0VTZ6RE9HcUt1SmpB?oc=5",
+    "summary": "America wants to be a superpower on the cheap. It can't | Opinion Yahoo News Canada",
+    "published": "2026-12-04T11:04:02+00:00",
+    "brand": "Superpower",
+    "score": 3,
+    "matched": [
+      "NAD",
+      "Superpower"
+    ]
+  },
+  {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "PERSPECTIVE: Canada, An Energy Superpower: No Longer a Pipe Dream \u2013 Mike Rose - EnergyNow",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFEwWFFabGN2ZVg2cmFiNlJOWmRrOS11N1luTm5XYUhnZk1KUGoxckgwUURBSjFESk11SzQ4YjZvQVFjSjNMR09FdVdGNXhlNEN0Mk1VN1dGYjRlWV9UYko2QVU1MXFLQmlJRnIzN1g0Y2hfZHFDelBmYzEwS0RYay0tTHNrbjNJdERxNG1ZRzlPVExBV09Rd3dLVmlGRkJoQkZ0QQ?oc=5",
+    "summary": "PERSPECTIVE: Canada, An Energy Superpower: No Longer a Pipe Dream \u2013 Mike Rose EnergyNow",
+    "published": "2026-12-04T19:05:45+00:00",
+    "brand": "Superpower",
+    "score": 3,
+    "matched": [
+      "NAD",
+      "Superpower"
+    ]
+  },
+  {
     "source": "MedCity News",
     "source_type": "rss",
     "title": "Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer",
@@ -273,664 +214,45 @@
     ]
   },
   {
-    "source": "Fierce Biotech",
-    "source_type": "rss",
-    "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
-    "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
-    "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)\u2014a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
-    "published": null,
-    "score": 2,
-    "matched": [
-      "continuous glucose monitor",
-      "CGM"
-    ]
-  },
-  {
     "source": "Brand: Superpower",
     "source_type": "rss",
-    "title": "Rams' Ability to Pivot Has Become Their Superpower - Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU29TRUZrbkhVUnBGb1FwdTVlUHZoZ2hpb2Vtc19FdFRsNnczd2ozRFpkRnpiNUswcmpIR25fdERPRmNJbnF1bnhVVWlScGxiYU4yWXZvbFZwT0RveXVKRnduOF9xUFNBWlljU244QXBtSFBtM2YzcHFNLUFybVRmREtnMW40Vks4VGVZemxOWjRHY00?oc=5",
-    "summary": "Rams' Ability to Pivot Has Become Their Superpower Yahoo Sports",
-    "published": "2026-12-01T03:40:00+00:00",
+    "title": "DeepSeek undercuts Sonnet on coding-session costs in OpenRouter comparison - Superpower Daily",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0trSEp4Slh1NkNwWDJETEp6eXFlbVV3T2dQeXhwYmppUlpnd3EzeTlxQzRWaE9NNmtjREdxSklGdTk3ZW1wekJmUmJqWENtUnl2S1MyOVRmczhZeGVVc04wajd1VGxtYWdvNGRuamVTTUtEaTBHOF9UUDYwTEZIdWJ1YWM4c2d3WWJ0eXl5M3BXNmhoWXF5X01vU3hFTFBYOEVzUkxnZnM1bDZ6?oc=5",
+    "summary": "DeepSeek undercuts Sonnet on coding-session costs in OpenRouter comparison Superpower Daily",
+    "published": "2026-12-07T01:08:00+00:00",
     "brand": "Superpower",
-    "score": 2,
+    "score": 3,
     "matched": [
+      "NR",
       "Superpower"
     ]
   },
   {
-    "source": "Brand: Oura",
+    "source": "Brand: Bryan Johnson",
     "source_type": "rss",
-    "title": "Oura IPO: Smart ring maker is planning a Nasdaq stock listing. See what\u2019s in the SEC filing - Fast Company",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORHZpdnJwRlVJdjRreU03Rmp3WVJRZ0dYSEx0cC1rQ2FvTDdWMTZxeE1MWlFsRmI4ZENlTHQ5OU84M1h5ZjJ2a3J1X2JLTFZWTU1BSWk2VHFBRGliN21obTQ5VFZseHY3eHpMamJJUE1rOVgzNHNjbXRRR0JHTzktdHI0V1ZCQmM3ZUlRWUlUQ3lMUEVoNUdIbUNKSGlzczF6TklJcENWNlVUNV83NGxsM0hBXy1seTdGN0hWeGhGSDdXc081ZExFV19UOFRVY1dLQ0wtSTlfWEtSbmtoaWFoRkhFUHp3R1V0RGZINnc2b1FqUS13ZGFpSHVMTGFZcHZwcU1PM2dTRFRDWTc4YnZIaXJMSzdJVTlaeFBxZFRLTXdaRWVobDdJUjViQzd2QQ?oc=5",
-    "summary": "Oura IPO: Smart ring maker is planning a Nasdaq stock listing. See what\u2019s in the SEC filing Fast Company",
-    "published": "2026-12-01T04:12:39+00:00",
-    "brand": "Oura",
-    "score": 2,
+    "title": "In National Advertising Division Inquiry, NOVOS Labs Voluntarily Discontinues Comparative Claims for Longevity Products - The Manila Times",
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQQUFTNUViM3ozNV9CcDZDRlRyWmJFZmhSZlExZmRrcXRmY001bF90b01qTWc5ZVJYOU1JOEhZbFJNS3FGdTRKcmU0c0NsaDN6VTNqRGxQb21wSFdtT2Y2SXlyLXJ1MVVHclhqN29lRWVOVkw4NVM5alpvbENDZWVBS1FiV05EbW5TOHRYZFFIeG9sQnpjQ0NxSWZ5N1RCTjdNUmowa082ZHhLdDZfb1U3S0FvU0VKTGFjUXI0SlRBQVI3ZVhSNEYxeHVfNHgwVmJxLTJFRGsxN2NqWGVrOWM5MjVDZVhZZEpiS21INkFfeUVRUGdCaXhRdEo5UXJXZTdzM3NJYm5TZTZod05teXN0dHZDcFkzRWVTRGxUR9IBogJBVV95cUxOd2FuLXlmVEdtUFdLM1FaMU9PZ19yay03azR3TVlpZE12Nl9KdFZlVkEwQWdhVmNUeEwwWVY4eERTYmRKMjNVUjJFMHpDWkpHTXAxZy0tYjBEeTREcExDMGhlVUkwMVZVdDRka0dZY3J6WE1tOTBMTmNYX01pZ1hOUDA2Z2lLUnJUZ0FWendwNlRxMGs2YjZRd2hXOUM2YnpXRUpucy1uTFJMMFBCaUw5U2ZBbTZHREhVenVQekswckpjUWxtb3AxLVdSUlRvRTd4QTlfNVZaMk1XSVpaekptbjhuaHlfM2NIa0VFQURkVmRMTUFjRFVScm1WN1hEaXJUUlpmWHlua1h2M2NnbEcxWVNKRmhudm1VWlo3Z0Vib2dMQQ?oc=5",
+    "summary": "In National Advertising Division Inquiry, NOVOS Labs Voluntarily Discontinues Comparative Claims for Longevity Products The Manila Times",
+    "published": "2026-12-08T14:48:38+00:00",
+    "brand": "Bryan Johnson",
+    "score": 3,
     "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Novos",
-    "source_type": "rss",
-    "title": "A six-month trial found NOVOS Core lowered systolic blood pressure by 6.1 points\u2014but the study was small and maker-funded - Medical Daily",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGlpT0hSRkUtRzdtVnVxamdNNzA2NnBJY05zNERTVldfbkRpQzFnUjVqWm9ReGdBOVJuQUZqMjVGb1kyb2VpdE1JNURfX2Y2VEJyTU9WQm1CSTQweWE3V2FjLUpPZWg2aGdhTkhzQ2poUG1GMXJkYUZOd2JubWhMSUJZX2o?oc=5",
-    "summary": "A six-month trial found NOVOS Core lowered systolic blood pressure by 6.1 points\u2014but the study was small and maker-funded Medical Daily",
-    "published": "2026-12-01T05:07:27+00:00",
-    "brand": "Novos",
-    "score": 2,
-    "matched": [
+      "longevity",
       "Novos"
     ]
   },
   {
-    "source": "Brand: Eight Sleep",
-    "source_type": "rss",
-    "title": "Eight Sleep offers free replacements after update disables some of its older devices - TechCrunch",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ29Gc2lGNFc2eFlDT2QyanctZWd4TW90bm5xLWZsMmdYYzlYS3VOZlRRUnZHd1NOU2lYY1BzQUN2VjNIaGd1Z2kwSWRQclM4eGlmR0JldnZucWhNYVNINVR2Vmk4WmVRbWNWYlFzU21hSnJVdXd4RTgzei1SSTVxMHJuY2QtQXJtQ200UVUxZXpPNmZmU0w1Y2xRWmRjMGxxcGFOM21DX1lxX0VmRi1KSDBaME0yVXdRX0VN?oc=5",
-    "summary": "Eight Sleep offers free replacements after update disables some of its older devices TechCrunch",
-    "published": "2026-12-01T06:54:40+00:00",
-    "brand": "Eight Sleep",
-    "score": 2,
-    "matched": [
-      "Eight Sleep"
-    ]
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Thomas Lingo Obituary - Columbus, GA - Dignity Memorial",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkNmZzlCc3dOOGJ0dnF1Sl9TUUViQTdfUDN3cERfb2EtUncxWjFBdXJZcC1jTVRGQU9EUTV5XzF4dzloZVBESUpCWTlHTGdvbHhHZHlJQlpsNDhyblFrTHF6Nk90NlBOZFRJUlhlLXQ2b0x5RnN3NzFoN1dUNGFVd0ln?oc=5",
-    "summary": "Thomas Lingo Obituary - Columbus, GA Dignity Memorial",
-    "published": "2026-12-01T08:00:00+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": [
-      "Lingo"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "PSG join forces with WHOOP: How fans can train like the pros with elite performance data - Goal.com",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnl2cFJHYW53eGM3WUpLTzJJaHVMQ1pHejVDZFBERmdFa1phejNJdXJJN2RaTDl3MWs2MWpEdWIyZk5yVm55bkhhd1g4My1PLVlyM0FNY1ZGbUc4eDlsekNHODJ4bERtNEFZY0ZCUTJFdTg4TkZjdm41ak5sa013UFdiS1U?oc=5",
-    "summary": "PSG join forces with WHOOP: How fans can train like the pros with elite performance data Goal.com",
-    "published": "2026-12-01T08:00:00+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "A Loyal Heart Towards God Is a Heart That Is Sincere\u2026 - Universal.org",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREd4T2Z2dFhkMElETlkycUhwRnFmR3VtWjZCSkJobk9mX1daclBNaVd1ME9hWENDbzlhVDR5SWJkQVNkY250aV9HemE3R2duUF9NZDh3Z3BuWWdxSlotajNQY2tLZWNrdmZadlRfdXhjNFZ4NjJXNzVNand1S1BXQWNMeUxQTGwwOHQzNXRjQ0lBVVlrcXVuaFJrTQ?oc=5",
-    "summary": "A Loyal Heart Towards God Is a Heart That Is Sincere\u2026 Universal.org",
-    "published": "2026-12-01T08:00:00+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
-    "source": "Brand: Lifeforce",
-    "source_type": "rss",
-    "title": "PoE 2 Ritualist Ascendancy Class Guide: Tree & Passive Nodes - Mobalytics",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HNC01MDljR0ZZZzJqN3I0NW9iRlRwaDNfT2ZTTmtOelJwdHl4OGctaWZJN1NBR1RDbWQ2SEFLLW5KZWNZNVFtZXQyQVIyak1DTkdzd0dWcw?oc=5",
-    "summary": "PoE 2 Ritualist Ascendancy Class Guide: Tree & Passive Nodes Mobalytics",
-    "published": "2026-12-01T08:00:00+00:00",
-    "brand": "Lifeforce",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Superpower",
-    "source_type": "rss",
-    "title": "Singapore says Asean states need not go \u2018bending and begging\u2019 for handouts - South China Morning Post",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2s4ekVTQVhITGtFZHJLQUhndXNCVldYaGljaU9GM2ZTZE11NXRES3dlWDV5QU0wQ1k5OTY2cjAtdU9MZEQ5QVctOWpTa0JMblNtbDNoTVZaeHdnelNHWWNHcldvTE5nQmc0V2V6NW1Na2VQVmlLdlVzSDlLampqTkpDb2VzMFV2MGFOcnd4RnFVS2Y1eG94VVlWQ21Xb2d0dFJ3WDE2M3haWEJTLTdGTGx3cFdGbG1VQVhpLWs3YVd1aDc1anN5eWZVT2UyNGxJQUHSAdIBQVVfeXFMTU5LcFdqTFdudXpKeENvNWVyTnl5a2syMXViMVVEeTlXZ0x5V2lMTXB0MFFGLXd4d0ZYbEdSa0I0V3ZSY3huZUprZEVNUnlLWjdmMDgyUFF6QXkySFBfSl9qeW1VZEJ0MndoRGs4aVRuMktrSkl0clp0SmJEVkJOU3hQYm5JMXV2Z3QtOUtmR1piZkRCc2k4WVlGVUhXMFlDM3ZQWVdmUWY4aEdyN2NBa01UcUJVZ3ZGTUs1LXNnVG1JVXdTYWd4Wmh0V2NQV2RJMUxB?oc=5",
-    "summary": "Singapore says Asean states need not go \u2018bending and begging\u2019 for handouts South China Morning Post",
-    "published": "2026-12-01T08:03:45+00:00",
-    "brand": "Superpower",
-    "score": 2,
-    "matched": []
-  },
-  {
     "source": "Brand: Bryan Johnson",
     "source_type": "rss",
-    "title": "17 Gift Ideas for Biohackers and the Longevity-Obsessed - The Daily Beast",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qbHVyMXMzcXhtMGwzT3BGYThmd1NycE5JRGtfSVlwTHJLeDNjQTFmLTRJSUtoRVRZSlBxSlduLW93aEJOa2J6TnNtT0NlVEVsOWJiUWU3dV9tbkNmT0p0UmtYZTc?oc=5",
-    "summary": "17 Gift Ideas for Biohackers and the Longevity-Obsessed The Daily Beast",
-    "published": "2026-12-01T08:12:38+00:00",
+    "title": "NOVOS Labs Drops Disputed Longevity Ad Claims - Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPajdsbFpaamJzdDZrQmJVSWpIT2oxcmVRVzhXeFZyR3RRellQeXppdzJCQ0tRTWUwaDdPcW01bksxdHBtcHZueldLMHJ4Tm1HMHgwOFI4U21Bb2VBa0tCVDZJN1A3YWo2aEt6SkwwSE9aTzZfZEdxLWdESERxXzBFWVQ4OHFUblRVWmtyc2NR?oc=5",
+    "summary": "NOVOS Labs Drops Disputed Longevity Ad Claims Wisevoter",
+    "published": "2026-12-08T15:04:00+00:00",
     "brand": "Bryan Johnson",
-    "score": 2,
+    "score": 3,
     "matched": [
-      "longevity"
-    ]
-  },
-  {
-    "source": "Brand: Superpower",
-    "source_type": "rss",
-    "title": "Buzz over Baba Vanga's 2027 \u2018superpower\u2019 prophecies goes viral as two this year fulfilled - The Standard (HK)",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORllRSEZ6MHpINGU2eDZGZkhZam1xTkxScjdfZlNocnpYVEp3Zm1QUl9jN1FoTzZucGdaem54QnhNOFl4ZkJ5WkE1SkV2YjMyU0JsMmphdjZ6SUJmWmoyT1BtQTVJbXRCSGlQUHJvTkxSbndYMVFHeHpveENPY0doZmJpdkEtUGR5eWVLWDZpcUlxT2daT3ZUVS13SU52WGJwV0JFcTFPV2JYZnNrT2JTeG1TX01sTEdEajFMTWVYa1pFZ2JQUHVBNkZ0d3d0eFNJcDFqcQ?oc=5",
-    "summary": "Buzz over Baba Vanga's 2027 \u2018superpower\u2019 prophecies goes viral as two this year fulfilled The Standard (HK)",
-    "published": "2026-12-01T09:07:24+00:00",
-    "brand": "Superpower",
-    "score": 2,
-    "matched": [
-      "Superpower"
-    ]
-  },
-  {
-    "source": "Brand: Bryan Johnson",
-    "source_type": "rss",
-    "title": "Olive Oil Shots For A Long Life? Why Biohacker Bryan Johnson Swears By This Unusual Breakfast Habit - News18",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNamdhNlBTbVRLSElCWVYyUENXZjZscEFfVmczMGJnTEx1NmMzTDJackh1empaNG1GS1pGQnVFQTdZYWdPcUVicUtkZVJybzFDLUJaUWlMWFJESTZmYUE0MEFsOVJfQ1MzTXpfNHQ5bnEtM3FLTTRJN0QyYjdTUGhwazVUd0JvU3JaQ1U5RlVwaHBXX1hONjdBRFMzcUJUS28wVmx0b1h0aGpGS0wwNnU5bnRfSFVvbHp2QmdtdjVXVmFKVmtzazZVdlphY3dfbm5vdlBZU2VrODVOMGhJd21IWGNPdVVkb0gycHpr0gHwAUFVX3lxTE9aQVEzSUFiRGc3cnQyazY3ay1rNEotdy1wQTMxa25GbG9KVTlTZFJKY0M5REc3MkF6SWE1X0VJTHM5enE1Yi15bmFMSXVJV2lkUFI4aWF3V3BxNDFYZlRuLXl2alNDUlhSekU0VUpRNk9BbkpmSzFhbzBhUGc4eGJEejNramh6N2o2UWw2Q1l5T2RvRF93ejVuZnBGc2FJbThfNWlBMlllOE9paGNmc0djYUxXajdMYzUwZDBNaVhSQlRMZXlWUTJDYXI5eEdLbW1LRVY4VU5iQzk2MW1SdGZ2WUhpYWdTYllFUklNZmxhVg?oc=5",
-    "summary": "Olive Oil Shots For A Long Life? Why Biohacker Bryan Johnson Swears By This Unusual Breakfast Habit News18",
-    "published": "2026-12-01T09:30:08+00:00",
-    "brand": "Bryan Johnson",
-    "score": 2,
-    "matched": [
-      "Bryan Johnson"
-    ]
-  },
-  {
-    "source": "Brand: Bryan Johnson",
-    "source_type": "rss",
-    "title": "Ethics panel reprimands former Atlanta school board Chair Erika Mitchell - The Atlanta Journal-Constitution",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0oxc0RTNDJwekltVW1ITVdOcTBVcG9LOTlYMEV1XzZ6ejdnSnFmRnBiNkhieWFVdXJjaXdwNG9CNVJXdzZCMHY0M0o1YVcyd1lHNW8zVGl2ajRCd3lBbXhjVDViV3BLYUxsOEhEanJNUVpIbm0xLW9yTE15ZXhSWmYweC1POExfblZnLWxsd1pXOTk1?oc=5",
-    "summary": "Ethics panel reprimands former Atlanta school board Chair Erika Mitchell The Atlanta Journal-Constitution",
-    "published": "2026-12-01T10:00:00+00:00",
-    "brand": "Bryan Johnson",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "It's beginning to look like Christmas in Lewes - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR3dNaG04aVowUVJpMWlmLW5kVTFIbkdLLV9rUmk4NTVZY2dXQk9hLUJZYTZjM21PcE84Vm1ISWJXYWMzTDFZaEg0RnpPcXdsTXBpM2x6RmU0akp0QUtMR18wdGp6amhxbVFFWWZ4alMydkxPeld0dl9iTmZoZkFCLVZKSQ?oc=5",
-    "summary": "It's beginning to look like Christmas in Lewes Cape Gazette",
-    "published": "2026-12-01T10:46:57+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "'FOMO, cheat code': UP CM uses gaming lingo to engage youth, asks them to create original... - Moneycontrol.com",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnllMFJibkxyaG5JRlZwaDgwUFJEeGx6N0JTSVoyNU1oUHlpanlsUVRMa0IzYnBldzFuY3hGRlpqSWlnclhnWmZpdUJsLWtkTlUySXY3Q2ZTeFJ5eGVaV2lXRWt1cmVUamlsT1hWelZNZVkwMGE0UXltRlhBSmQyamJFamVpU3RFNXVzQWlEdVBOX2xuVkd4YmpzUlZVejlvVEtzbXJ2UGU2NXpyb25LYXVfdlNELWF5cFNxQjlTNXZkUlBlYzFPOEhsSmF6bTUxSHlUODVjMWh3emhlRVhV0gHkAUFVX3lxTE1ZRm1XZVc4bk1pN3JZUjZXRFBnTVRTVWZMNEVwZGs0aGFzRUxCdWdpZkZYOExOVzgxalBoOFlKRk5NUk9kOV8zajA2cERYbVRQdl9MUFRnb0lKQUc3Qlh1MnZJUkFRZk84R2Y3QWdCTnJuekV5QmttcnhQTk1UdUhoOFhsT0txNzRuNTNuMkUyTDZUVlI1SUJXY2dkUlhqR0JZUHJJUGxNQzRLTUlkMTZoeWFBUlFEbVB0WWhfMnpzOFkzaThGUXJmR2FDM1pXaE52OXBZTTlRRHk2M3haWkl2QVp5Xw?oc=5",
-    "summary": "'FOMO, cheat code': UP CM uses gaming lingo to engage youth, asks them to create original... Moneycontrol.com",
-    "published": "2026-12-01T10:49:11+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": [
-      "Lingo"
-    ]
-  },
-  {
-    "source": "Brand: Neko Health",
-    "source_type": "rss",
-    "title": "11 Miami Wellness and Beauty Destinations Worth Knowing About - Grazia",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aOTN1RUVJeUhTdEkxZG1uOWVPWHRORWg3UG1wd3lTaUpWcTh0YzB4Sm5EUmt2WE44dDBsME9FS2lRSDlOc1QxcUJndUV3VGtzS2M1N2d2RlF0OExyWWJJWEx0QUVBd0pnUVJweW9XNWxJamcxRE1RTXlJTQ?oc=5",
-    "summary": "11 Miami Wellness and Beauty Destinations Worth Knowing About Grazia",
-    "published": "2026-12-01T11:13:54+00:00",
-    "brand": "Neko Health",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Hemp beverages should be regulated, not erased - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaU16aWZtRlhHRTJYTEZJMEVzNi1mcXVUTXRsekRZYVo4NjNRd0xHNWo0ZnJwY3FaLXRGMTdNMFNvbDEtME91VzVsV0R3cjR1WWRSd2VpV3dJR01wdUIzeU9yX1BwbnNNODJYSGhiVmRILVlGd19WN3RPMllzcmZEZDc0OFF2WGFmc1JuU0RLeEpZdw?oc=5",
-    "summary": "Hemp beverages should be regulated, not erased Cape Gazette",
-    "published": "2026-12-01T11:31:16+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Levels Health",
-    "source_type": "rss",
-    "title": "Life Expectancy in Northern Ireland 2023-25 - Department of Health",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53OE44dnBhY0xYWnpSVEpqMGpxakpjWGp0SHNtVmhHd1dvREtJeDY4V0NQVlNXUmV4eUp1ZldzaWtkbzFmWEdhR09DVjE4emp5T19pb2ZnUmVjbjc3dkh1eC1FbHcyemNtYWlhT19KWFFPQUQyOVNPSjRPRzRDUHc?oc=5",
-    "summary": "Life Expectancy in Northern Ireland 2023-25 Department of Health",
-    "published": "2026-12-01T12:00:00+00:00",
-    "brand": "Levels Health",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO - Crunchbase News",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM092R3J2MG1VZFZZSlBOdzFTa0tfOE9feE1FcGFnb2RPVU9RcE5lSGFLRnMweEJxaFB5cWxpVUFKSmkzWXV2dUNBSjlqZDhMLUw2LTRYY0tSWjdrcWhHcmptMDcwYktCel9vSm9haldDcFJtSGtXN19GUmlSLTdjN0I1REk0ZGF4RGlIbEI3eEsyVEVETkdYRE9aWS1HTDQ?oc=5",
-    "summary": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO Crunchbase News",
-    "published": "2026-12-01T12:00:43+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "Whoop\u2019s fitness bands can now detect strength exercises automatically - TechCrunch",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZThvZVdib0hsRi1HVUZsOWUxVll6ZTFqeWlKaG16bGlfSUlqSndEY1Y1QjZFSi12c0dhcnhnU1Z4Z254cXVGQm5RNk1tVjFNMXhnM01hclhLdHoxUHVYbk5RUm5oMzQxZzB6QmlTYUJUWWxCMHFIMmtFVm1RSjhkdmNaQkd4ZDd0V1g3S3VQR1ppanEzQ0JrTTBkVU9zU1A1cXEwSFVn?oc=5",
-    "summary": "Whoop\u2019s fitness bands can now detect strength exercises automatically TechCrunch",
-    "published": "2026-12-01T13:00:00+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "Whoop Acquires Startup That Uses AI to Automatically Track Sets & Reps - Athletech News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjdiZHAzYS01SWEtWEhfcXRrMUZhRm1rNVZXN2gxM1ZQM01DcUhIV0tDRHE0TFY2V21rTmYya1hILUZBSVRNSW8zZS1WX0RUYW9LWGFMaUIzNVpjQldxclhPQmlWb2lhejltaC04RzE0TW1hU2RGSmFMcjd6NDZKZ3VFVmxCRml6cHlTaDloeHdheUtaVEJfcmlaU1RyLWlhOXJYS29kb0R4a2ZYUHc?oc=5",
-    "summary": "Whoop Acquires Startup That Uses AI to Automatically Track Sets & Reps Athletech News",
-    "published": "2026-12-01T13:00:00+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "Oura Smart Ring Deals Aren't Over Yet, With the Ring 5 Still Cheaper Than a Budget Smartwatch - Gizmodo",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0pqTUZGWGVfNlZVRmJXN2ozZWVyU0FhVTc0MjMyaFRyN0RpR1BzbGRRU2tMUW9uQjhZNF9PRnBJc0RIN2tvQ1hoa0xob0NfMVctY1k5WmkzVmluazYzZmtPcEZ2VGxTN040cnRMUERLU1dTcFlPMzhnc2dqdHVWbGRUdVY4ZzJEMGNGQ19DQTUzdW5kRzBSb2ZpZFBnN2pSTlhyUm13YTRORENBTDcwRFZQQV9KTnNSUTBpd3BjTQ?oc=5",
-    "summary": "Oura Smart Ring Deals Aren't Over Yet, With the Ring 5 Still Cheaper Than a Budget Smartwatch Gizmodo",
-    "published": "2026-12-01T13:10:43+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "What's next for WHOOP: WHOOP MotionTrace technology January Jumpstart - WHOOP",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qSW1vUVlqTWlfM2FfZ3lHS1kyZHFsdEo1WXMzbU9OSWxEN1RRMFlqSDVPaVJ6SUJObVk1UHNRQnNFckxaN0I4ZzEzeldhWUc3ZjdjczNNYk9uVnJQSDVXTDFZUTJVZw?oc=5",
-    "summary": "What's next for WHOOP: WHOOP MotionTrace technology January Jumpstart WHOOP",
-    "published": "2026-12-01T13:31:16+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Eight Sleep",
-    "source_type": "rss",
-    "title": "Eight Sleep Is Replacing Older Smart Bed Hubs Following A 'Mass Bricking' Incident - Engadget",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanBTOW5zN05fQXdDYzkxUzJSeVVDcm1FanVndGN3b2E2TWF2YVN6dE5OcTh2YzRWa0RmS0M4dGpyejdkSHI1cW9WeVZJSzEzWEpyNGJmSFFJVHdIcDNqNUVNb1Y1M0xIb3Y5VURESnFmaTcxSGhJa244b1VUOWs4cVJweFBQYzZBU2U4YkctMWtJVnJRZHhBWW9KZWk3ZUNFUjAxcks3cFVnNHdfNUZDcTRnUzI?oc=5",
-    "summary": "Eight Sleep Is Replacing Older Smart Bed Hubs Following A 'Mass Bricking' Incident Engadget",
-    "published": "2026-12-01T13:36:48+00:00",
-    "brand": "Eight Sleep",
-    "score": 2,
-    "matched": [
-      "Eight Sleep"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "WHOOP Unveils MotionTrace After Acquiring AI Startup Motra - Unite.AI",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDY3SGlSbHR2TjVyM21hclBNYXRYMXF6UFo5anpZdXh2OFBVN1dKQ0RZVzhhWDVGcXNNNlZKa0ZTRUpQMkU2eE1YX0RjUUp1Rkw3dEpoU2tzQ3o5YkV0eXFNRmFkOHNXdmhVQ0xYb2R4eEh6UThCaHJYZF9Yb2hLUWUxbEZTR0U?oc=5",
-    "summary": "WHOOP Unveils MotionTrace After Acquiring AI Startup Motra Unite.AI",
-    "published": "2026-12-01T13:40:04+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Eight Sleep",
-    "source_type": "rss",
-    "title": "Eight Sleep is replacing smart bed hardware that broke after a bad firmware update. - The Verge",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYlVxN1ZzVVZhbGNrOWw3am16bFA2ZnZXNVZRQ1Fnek1QbUVCcXl5cGpjNmRxZFZoVzZPc1UyMFhnRTlFczhGZlZFa1RRVlBqZkliekZkRkM5Wnd2ZDdZVkNETFVuOWdEM0dQaUNYS2ktcFd5MTdxRngxWlEzaF9yZmk1bUVKSi04ai0xY3E0ZG5WOGRLT3JyZw?oc=5",
-    "summary": "Eight Sleep is replacing smart bed hardware that broke after a bad firmware update. The Verge",
-    "published": "2026-12-01T13:43:29+00:00",
-    "brand": "Eight Sleep",
-    "score": 2,
-    "matched": [
-      "Eight Sleep"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "WHOOP Unveils the Future of Strength Training with WHOOP MotionTrace, Automatic Exercise Detection - WHOOP",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNemh6TUd4cXI1OVpubFhRclllNVlyZkE3U0NWdUp5VWlGYUxrbDRlWE0zMG5YUHJkWENUMF8xZ2pucHUxYVVyTUMyZG8zWUI0OVJ0Um9UVW1UeDlLR3o1VFVMR2pRaTJpMzBLOTZRcHNjeDZ1aDdRYmI2VnFLX1BKTXRDTmJWLWZpUEIzUnZST1JjWnA3MXpTRVdzeFU5MU41ay0yS0hPclYtV0R5MUF4eS00ejBzNXpPVi01TzlVSGt3eVdVU195MEYxVTc2M0pEY2JfbE1B?oc=5",
-    "summary": "WHOOP Unveils the Future of Strength Training with WHOOP MotionTrace, Automatic Exercise Detection WHOOP",
-    "published": "2026-12-01T13:55:09+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Louis XIII Is Offering Its Most Loyal Clients a 100-Year Supply of Cognac - Elite Traveler",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjAwUldmQWhPcVR3T0JRZnhYUFcwaDlBNWFYMGo2XzFpcXNGX2dkaG9nSG5FUlo4TEZqbmhjbTQ0cUpSUUhNYnpZRWhObElSSWhEcXBvQU4wVUpDOVEweG1HdExmTnE0MnFlQ2hWeWJuY1h1VlZoaU5wcmtPMWZaM1dQUEZnSENXR3N5NlRNZmJFZWk5d2twNFMzQUlkbDBSeUtvbVhEX0w?oc=5",
-    "summary": "Louis XIII Is Offering Its Most Loyal Clients a 100-Year Supply of Cognac Elite Traveler",
-    "published": "2026-12-01T14:02:01+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
-    "source": "Brand: Eight Sleep",
-    "source_type": "rss",
-    "title": "Eight Sleep Offers Free Replacements After Firmware Update Bricks Older Pod Hubs - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53UmpmeGRVMVpzNl9UaHljRlVoWkt6OHV1aWp5VFVINFk2M2hzczdIUkIzQWgtQlJVZXBxbnFPQTlUd0R5TFY2enVCdEJqeHR4eGdkN1daenFxVVpNS3phVmJvaEswRHg2LXdENkswUkNTRVFUSmc?oc=5",
-    "summary": "Eight Sleep Offers Free Replacements After Firmware Update Bricks Older Pod Hubs BigGo Finance",
-    "published": "2026-12-01T14:05:00+00:00",
-    "brand": "Eight Sleep",
-    "score": 2,
-    "matched": [
-      "Eight Sleep"
-    ]
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "[Expired] Get an Oura Ring 5 for Just $99 With Your Amex Platinum Card [Through November 30] - Upgraded Points",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UWmVoUXlFaEZoSmY3eE9uQnRKemhkd1pMOTVpRFUwTW5sbkVHb3VHNUdzUzJsdkY0T0hqR3dJY0p1LVVVSlZoMHduWTUyS3Q0d1hvVG9wcEJLNWZWaE9hc0E2bjlZenQycHMyVnNheVJIWndlZ0E?oc=5",
-    "summary": "[Expired] Get an Oura Ring 5 for Just $99 With Your Amex Platinum Card [Through November 30] Upgraded Points",
-    "published": "2026-12-01T14:08:21+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "There\u2019s Still a Chance to Get the Oura Ring 5 On Sale - Men's Health",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZFNsSWpyRjNUWHk4NTVmcXZTU1BBXzhFeVpoRlJmRXNTTHJrMGJvdjJxVGxjTE5CWTRBRGVfXy1pckQ2dm5UUlRQUDFnSXRvblNNUi1FSmU0YWNWM1Z4NlhpcFJMblVydmpQRWJieDVrbF80UWFsV1BCN0l1T0UyaWp6b2RyNEZIR01WaWxrejRNMHVZZlE?oc=5",
-    "summary": "There\u2019s Still a Chance to Get the Oura Ring 5 On Sale Men's Health",
-    "published": "2026-12-01T15:15:00+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Eight Sleep",
-    "source_type": "rss",
-    "title": "Eight Sleep CEO reveals how AI could revolutionize the way we sleep - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyVDJYdTRYSFN6M1Atb3cwT29DcXJjbkV4Wm1tbXRBM0s2MkxJTzc1blJnWnlCRmhOTUd6Z2hocVVMVWk4U0tVaVVQcTF6YUZkZFdTU0VGWGVxbXpjdWo4RmMzanZEdGVwaVRyV05MV00wZ3k3WnF6RlJPWXhBZw?oc=5",
-    "summary": "Eight Sleep CEO reveals how AI could revolutionize the way we sleep Yahoo Finance",
-    "published": "2026-12-01T16:30:23+00:00",
-    "brand": "Eight Sleep",
-    "score": 2,
-    "matched": [
-      "Eight Sleep"
-    ]
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Family atmosphere, loyal clients fuel expansion for Santa Rosa barbershop owners - The Press Democrat",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd3FfMG1naVE3UzVBc0Fic1VoMVZHOTRIcS1aYWxHN0k0aVpfeXZHZFhPVnFNbkdfd1IzQlZ0UGJZXzJWTjFIWV9vdUlkT3hhRmtWTGFNQUFVMkljTXJfTVM5aXdDRjNxVVdvcnpaTGRLTHNhdEdfMnQ5UjFuNnY5Zg?oc=5",
-    "summary": "Family atmosphere, loyal clients fuel expansion for Santa Rosa barbershop owners The Press Democrat",
-    "published": "2026-12-01T16:38:57+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "WHOOP MotionTrace brings automatic exercise, rep, and set detection to your workouts - Android Authority",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW1Nc05RbVRHZTFvUDdOeFFyOWU1QndFcEx5aWo3UEM3RzJKaUpnaUdkQjZtcXBHcWlMc2tGeTFLVThxWUsweGNrdEV3NFhJWkhYaFVOWmVnTUdWM1pPVjM5RGpxVE1QMlhZRUd0cTJjS1VHQUZpcEF3dWlNQlZreXh1TlpyOFJPNFh1WUpibUNic0N6eVNvRnVCQlo?oc=5",
-    "summary": "WHOOP MotionTrace brings automatic exercise, rep, and set detection to your workouts Android Authority",
-    "published": "2026-12-01T16:43:00+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "The new Oura Ring 5 is still on sale for its lowest price ever post-Cyber Monday - Page Six",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLXlMWWF2YzlTTEplMVI3M2hTU3ZnQVB0ZEczM2FSdlhyNnVJOUppWkMwa3FLVWZPelljR1Ffc2ZHRmU5dWI4eDlQLUF0aUM4VDN3V3Z5b2dvRTE4dHJtMW5ZR3NuT3o2S2xpWm9fTU8zRGFmdU1OTDI4dWpVZUpwMFZBOGJoNF9xWVJ3V1RWRjVpWnBZaHltMWZraWtraW10NWJZ?oc=5",
-    "summary": "The new Oura Ring 5 is still on sale for its lowest price ever post-Cyber Monday Page Six",
-    "published": "2026-12-01T16:44:00+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "The Oura Ring 5 Was My First Black Friday Buy (and It\u2019s Still On Sale) - New York Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnVSSHZiRDVFMlgyNWdnNHhNcDl6aW1QazNjQlhfMGRqQW1KSDMxekRocXJjYkxSWTk0bVotQkVPVFVBNUdMVmpQSkYzX0w4cVpScmU5R2ZUbUZxRkxNRVFEZm1PdHpRWjRva1JMNm1lZEVaSUs0a3J4cElCemZWenZB?oc=5",
-    "summary": "The Oura Ring 5 Was My First Black Friday Buy (and It\u2019s Still On Sale) New York Magazine",
-    "published": "2026-12-01T16:56:00+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Giving Tuesday at Love INC - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56LWotZFZTVW54bkRyZW1sR3p1SGFrYWxuV1VPYWxPMnhieWFNd1o2XzJhOFZqcVJBVTNEeThsaEpObzBiSGEzVWptb1JvZnhkU29nMXc2VVRfTWFoMVRVT2JhVE5uNUZjNXgya1FLb0Vwa3N2dUJsTkJEUE1YZw?oc=5",
-    "summary": "Giving Tuesday at Love INC Cape Gazette",
-    "published": "2026-12-01T16:59:34+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "Quest Exec Says Company is \u2018at the center of healthcare\u2019 Following WHOOP Partnership - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3NsMzhYdlkwZ2lBUl83cXdDMmtGZDBBRUd2dTRnVVZEdWpTcExVbzBoSG9OUmo3SW5JVWhmUmpDZ2xmT25lbExrRDV0Z0dxUU12aVRNTzk5ZlowX2l1Q1R3YWJxajlKU2JrUXQ1OEFkbkUzc0w3T1c4UkJQX3FYTHNhTQ?oc=5",
-    "summary": "Quest Exec Says Company is \u2018at the center of healthcare\u2019 Following WHOOP Partnership Yahoo Finance",
-    "published": "2026-12-01T17:07:07+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Building Homes for Heroes Appoints Loyal Source CEO Brian Moore to Board - citybiz",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlFwNlozbkN3MkdsNFIwYWVoMGhTc0ZLZmw2bDRDUUxNTXpBMFJ3Ynh3TDM2czRVbElGeUJPSWJKb3lSRXo4MnBnTXc2RUplY2gxQWNyTzF2Y3cxSnV2aERUaXNRallzWGg1UEEwQXNMR3RMQ0tHUzF0RnN6eTlXcl91ZXBjZmJTS0ZuMjNIMXhSQ2FrdDlkZmotdnRHYVp2OFJlcHhfdmFVaUJYalRMNw?oc=5",
-    "summary": "Building Homes for Heroes Appoints Loyal Source CEO Brian Moore to Board citybiz",
-    "published": "2026-12-01T17:16:34+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
-    "source": "Brand: Levels Health",
-    "source_type": "rss",
-    "title": "Green groups call new plastics treaty text a holiday gift to industry - Plastics News",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOUlKdTI2R3NxSVpkLTdzakx0NW10MXpGa3lTMzdVNWxuSnMzQm5lMnI4SWQwNlBfNmhIc0ZWcWZBWEpmRXZhUlEyQzV3Ni1ubldONlg0MkJBOENycGxXTTI3VmJRdTByX1FTNFluMjZkTEdkR3FwSEJja3F0dXdycGRwX0o0SlZXNEVHYVI1UWJOX3NBNFdJbmx4YVZhMkFO?oc=5",
-    "summary": "Green groups call new plastics treaty text a holiday gift to industry Plastics News",
-    "published": "2026-12-01T17:31:00+00:00",
-    "brand": "Levels Health",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "Whoop acquires AI strength-training startup to boost new product - Sports Business Journal",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXhHZzhJanhvSkJ5RkJYejVFQV9MeVk1enlpRGg2YnV4QnNWVEprZ2l4RUlJZENkV2lvT1dVNDF1cnRPa1BJUVQtZEZSejgycEpIYm9FdnFfVVYtaDVmOFhpZVpwWGMxSGJyUzNNa19fSmJXR2p5dnVHczBsckl1bUtSeHJBQTUxSi1KejlCeHZGb3Fmbk1rUUJ2VGNnUExMMEFfdl94NFhKOXBKUUdGTDRMR056QWN5RTlFVlVHZmE?oc=5",
-    "summary": "Whoop acquires AI strength-training startup to boost new product Sports Business Journal",
-    "published": "2026-12-01T18:13:35+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Eight Sleep",
-    "source_type": "rss",
-    "title": "Eight Sleep passes $1B in cumulative sales, says CEO Matteo Franceschetti - Dealroom",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZk1vOVVzU0pkMHE0T0UtOXBmWC11alpaeWdtUkN3OWg1SEh0MXdGbjFlNHFhbFRLRDczaTlDcGJ6cmhIREctR0UtdDZvRm95QVFmSlc2YjEyMUhqM3NGb19PM0VxUWlIQkVyYVI0SjVHbDN2bXlMYlR1QXloWkJ2azItVmpQQmRxaHBMNmFGczg5emRMTXBNWjFVSFdvRDlialczQUxqSVc?oc=5",
-    "summary": "Eight Sleep passes $1B in cumulative sales, says CEO Matteo Franceschetti Dealroom",
-    "published": "2026-12-01T18:22:21+00:00",
-    "brand": "Eight Sleep",
-    "score": 2,
-    "matched": [
-      "Eight Sleep"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "WHOOP wants you to leave your phone alone at the gym - Gadgets & Wearables",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQmNDVjRxdDJGdDBKbUtDRVpjQkc5MW4ybmxlMF9sN2Y1Vl9hb0xpVElFQzNaclNmbUZ1OUN4Y0VHTlhPT09Nel9lNDBqaW9SN3VzcXBWaEF3eUpRX1Qtb1JjYmFFdzE3b09TOGRyR05VY29jTEN3dEZZWlE4a29STkF4cjFpdzdWWWxMMkI5S2hrRkk?oc=5",
-    "summary": "WHOOP wants you to leave your phone alone at the gym Gadgets & Wearables",
-    "published": "2026-12-01T18:50:03+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Bryan Johnson",
-    "source_type": "rss",
-    "title": "Top Wall Street Regulator Nominees Advanced by Senate Panel - Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXp5QkQ5a3ZSWmdSY25EanEwRkpBanZwVElaeFpMT0dVZDNpbDhPbDhZMGdmSGJBMV95SDNvWWtMUl9QOVNuRXdrUGxBWF9EeE5zQmNZSENvMnNreks0Y0g0RmE4Wm5NZm82UU9scnEzU0VtNTdkRHBFRzhNNnpHaTlGc3FVeGtiVHVVdjlYLXEyTTV1ajRfTFBoaC12RGhHMWs5Ui1FMTUxaGIzRWpJ?oc=5",
-    "summary": "Top Wall Street Regulator Nominees Advanced by Senate Panel Bloomberg.com",
-    "published": "2026-12-01T19:36:33+00:00",
-    "brand": "Bryan Johnson",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Oura",
-    "source_type": "rss",
-    "title": "The Oura Ring 5 Is the Gift of the Year, and You Can Grab One for a Record-Low $100 Off - CNET",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzRLbEEyNW5Da1p1Q083OUUxT19ndDVLM2dtX2Z5UWZUbk9pUXhRUGk2ZG4tQUN0VTcweE81SjJOZ3FFVS1scEN0MG8xbVVUcVA5cVM4cXhFQndFdnNNRXpqR0tzU2NtaFFNUF9GUFBNVl9jcFFadVh0dnAzdF9DM1IwT1Y?oc=5",
-    "summary": "The Oura Ring 5 Is the Gift of the Year, and You Can Grab One for a Record-Low $100 Off CNET",
-    "published": "2026-12-01T20:03:00+00:00",
-    "brand": "Oura",
-    "score": 2,
-    "matched": [
-      "Oura"
-    ]
-  },
-  {
-    "source": "Brand: Whoop",
-    "source_type": "rss",
-    "title": "Whoop Adds Automatic Strength Training Detection - Gizmodo",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44ZWdVN29keUF6ZFBMZ3pKT3hjMGoxNWx4cS1HZGppY0hUeElwNEJ2MEpmMUZmRnJubWNXOEgwUkFMcF90M2xzZXdYVEdaN1VyYTFDYm1xUTRNMUt1UVNIVFJPS0xGQ0JfWGNXdUEzMVoxcXVHOE93akV4SGtaSkk?oc=5",
-    "summary": "Whoop Adds Automatic Strength Training Detection Gizmodo",
-    "published": "2026-12-01T20:20:05+00:00",
-    "brand": "Whoop",
-    "score": 2,
-    "matched": [
-      "Whoop"
-    ]
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Newly Listed: 20013 Newry Dr #4 Rehoboth Beach, DE | Grande At Canal Pointe - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkt0VV9rb2M5Ymw3OFdKRGItQk1teEtDZUpmMWhYbTA3S21PVG9raFRXc1pCSTJJZ1FuM0RsMXl2NWR4NmlmQXM5SzBUTFdadjZvZ3RHQWl1NmJRcTF5NnN3RTg2YUVMcngtQVVEWjN6czNTX3VmRG92VzVHZ0FzMFdlVmdEa0RKVkJxOEttWTkxNjdDU3hHeWNtZXMxS09qTktUNU16ZTZPNGpsNFdINHVYN2dwd0o3?oc=5",
-    "summary": "Newly Listed: 20013 Newry Dr #4 Rehoboth Beach, DE | Grande At Canal Pointe Cape Gazette",
-    "published": "2026-12-01T20:44:00+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Function Health",
-    "source_type": "rss",
-    "title": "PPVP - 2026 Investor Profile, Portfolio, Team & Investment Trends - Tracxn",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbndNdHpjNXhudm1ETHZ3U2s0ZUxsWU9HM3pnam9rRGc5TG9vWDA5XzdXd1RGRFctNDd3SXFlYzhGZ3lpR3NaSmlvYWFIaUxQWG1YMmJEOXUzWUt5Q1RsaVYzUUpZYnY1MHBaSVB3dzRkUUVuQjlfbEk0QlBZc3ZjeXFZTU03dlBlTnVNeWp3UTk?oc=5",
-    "summary": "PPVP - 2026 Investor Profile, Portfolio, Team & Investment Trends Tracxn",
-    "published": "2026-12-01T20:52:35+00:00",
-    "brand": "Function Health",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Newly Listed: 26486 E Pereling Ln Ocean View, DE | Bay Forest Club - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXJ5dUY3M2dSYzE5bEpTMll0RGVpWTdNVmpnMnBNSFNsNWRKSGdzYUdaRzBXTWNqS3o1N1F4ZUNhejdweWJqSTl0M25nWW5OdThzRGVBYUdGUTZrVzFTLTF2Um5GOUNPbFFRWmROSEExT2ljUFdHcERyckMzRHhJeHN3NTNFNWh0WkJjNFd0V0dRMF9DeVkyMWctcVJ3bkQ1Z1FRNVlkN1JmRFJDTmZKRFpn?oc=5",
-    "summary": "Newly Listed: 26486 E Pereling Ln Ocean View, DE | Bay Forest Club Cape Gazette",
-    "published": "2026-12-01T21:12:29+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Bryan Johnson",
-    "source_type": "rss",
-    "title": "Obituary: Judy Johnson - Columbia Gorge News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZm1ERnkzekpBcUQ5QnFkWTBFOTlKRi1BYlNjM2gwQlhoY2J1aVJySEpwOTVPNjh3eGYzR2FrMHZlTDBDaGhrQ1RqN0tHdEJ2Ry1zVjZaZEJUbUlpaXgzMTFqQXYxWG5LZ2hrdi1BQ053d1k4V2NYWXNnRDZ2bVV1dVFsUFQwYUhRVmpwMVpvVVJ3d0IxdmRvNjlXMTRNMFA0blRvWXZSS3dNLW9DLTdnak1hN3lUYTQ?oc=5",
-    "summary": "Obituary: Judy Johnson Columbia Gorge News",
-    "published": "2026-12-01T21:30:00+00:00",
-    "brand": "Bryan Johnson",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "\"I'm going to be loyal to the club. I feel very good \u2026 - Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1JMT1FXWVVPYTdlV1dUUkdYRlVveUxidk9Xa2RENW5hRHRHUERaRG9MMXJkckJqd0ZyS3VWZ2FuTjU1cV9QekZ2QjJyTnBYX0hYRmJnalRmUFA4dS14RndLa1p6cFUxWlRsQ2FKOWE0cFpTTjdpSm14S1pxS2VubDZ2dw?oc=5",
-    "summary": "\"I'm going to be loyal to the club. I feel very good \u2026 Yahoo Sports",
-    "published": "2026-12-01T21:55:56+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
-    "source": "Brand: Bryan Johnson",
-    "source_type": "rss",
-    "title": "Obituary: Judy Fay Bryan Johnson Jones, 84, White Salmon - Columbia Community Connection",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUs5Z19CeDI1WmVYbmg0NUFXNTdfcU5OZXJaTXVsN2NGeTJkZTFrQkhBUGlUMjZIY2QzZ19mUkF3TGstZXp3aVZHTHVHVGxRWnVPOGVfaFNXbjI4MFJfZUVHZWlLQU5nVmNsY0dBQzFlZHNJWjBhdF9DYjM2MzYwWmczVE03eWNvS1JYTHo4dnFGa01Vak42bXBhUTFHUElSaGloaFAwTEhyelVGTnpYcEVocW1Lb3B4Y3NwMkNySQ?oc=5",
-    "summary": "Obituary: Judy Fay Bryan Johnson Jones, 84, White Salmon Columbia Community Connection",
-    "published": "2026-12-01T22:00:22+00:00",
-    "brand": "Bryan Johnson",
-    "score": 2,
-    "matched": [
-      "Bryan Johnson"
+      "longevity",
+      "Novos"
     ]
   },
   {
@@ -984,11 +306,24 @@
     "matched": []
   },
   {
+    "source": "Brand: Oura",
+    "source_type": "rss",
+    "title": "Oura Knicks Partnership Expands to Garden Concerts as Suit Challenges Ring's Sleep-Stage Claims - Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVDc4TzdEbFAyTGg5T096MnhPaU9NT2k0aFRMRE9uWFFhOEtLdXJRM0VhRkFFdnBiWHJQX0xoY2NLeGlkbjB6amE3ZVdlUkd6dlRUM29LbndMQUd6ckJIc0NjbXlCc3RPTEhKemJXeHI5SXBTd0RqUVl4UW40UVVTVUkyTWU3cmZXYUR4azM1c2FnUFptVlc4OXpnVmlxWXNfQ3pNRTFlTWlhenl0di1RMVB5bHJnZWJ0OGdoQ0EyX0FTZDJqYV9rNjdGUS1UQkxqZ2RmclNKaExYbUE?oc=5",
+    "summary": "Oura Knicks Partnership Expands to Garden Concerts as Suit Challenges Ring's Sleep-Stage Claims Tech Times",
+    "published": "2026-12-02T01:21:59+00:00",
+    "brand": "Oura",
+    "score": 2,
+    "matched": [
+      "Oura"
+    ]
+  },
+  {
     "source": "Brand: Neko Health",
     "source_type": "rss",
-    "title": "Top 5 HealthTech, MedTech, Digital Health and Health AI IPO Candidates in 2027 - https://www.healthcare.digital/",
+    "title": "Nelson Advisors: Top 5 HealthTech, MedTech, Digital Health and Health AI IPO Candidates in 2027 - https://www.healthcare.digital/",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDM4eWk0MVZFaXJQM1I3WThid21oR1lJaGdpTkxPOHZBWlBqc3dWZnhsS1A3T3N6RnR1LUV0WHVhUm5nMmptM2lTRDRGOVo2NDNsYWg0TDVCWFgzb3hzRExUUGIxbWxvSnU5VDNLd1pJa0FSVXVxWWs2aTFwQ2hQd0dScEdmYlhuV2tCSVhLRkRocndUaEpTcE5JWVpFX0FoV2JleXUzR1QzMHM2OUJGanNBdEE1OWlqYUpqS1pCNF9sTExkeThQSzRPX0Vqbnhf?oc=5",
-    "summary": "Top 5 HealthTech, MedTech, Digital Health and Health AI IPO Candidates in 2027 https://www.healthcare.digital/",
+    "summary": "Nelson Advisors: Top 5 HealthTech, MedTech, Digital Health and Health AI IPO Candidates in 2027 https://www.healthcare.digital/",
     "published": "2026-12-02T05:17:23+00:00",
     "brand": "Neko Health",
     "score": 2,
@@ -1013,6 +348,28 @@
     "summary": "Biohacking Market Analysis Reveals Major Growth Opportunities openPR.com",
     "published": "2026-12-02T06:10:52+00:00",
     "brand": "Elysium Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "Vijay Kedia\u2019s 10 Gen Z rules for building lasting wealth - Livemint",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDJiQnJYSEdRdlprdF9maWRZTnl2VG5fT2JKWFZDM0Nma3BQSzVZdW1YSDc1a1Q0QmZDUWJNYktaZ0tFVHU0a2F6Z1hidnNERkNvWHg0dDUxRnpiRHQ2Y0M4OGpQWGlObGZxY2hDTmQ0NVJzSG1sNUZKY0tfRnBjRnZvTEZqRWpqZzdVZGV5MUk3RWREdE1LdFNzS0FqVWdzX2x6MnF0aWhNbHVzU1JoUNIBtgFBVV95cUxOaFZGYlhEcU5TZ1ItaXU0ajF1bV9GMS1NZVJQSVA5aF92S3FlUndjTjN1VWxyUTJvUWZTc0oyQVlqZndMZ2l4LWk0a0lZU3lpYlNGWGpEbzh3ZDBRRnZZcXQza04ySEFtenZXTmhZUmFrRlA0M3E2a2lNUE9QNGpZUEVucDFMSzBIdjVFUkZYYzl1Ym41eG5YMjBUdVZiaTFLLVhXZWdhaXdHZFZYYjZoMTRHNTQ5dw?oc=5",
+    "summary": "Vijay Kedia\u2019s 10 Gen Z rules for building lasting wealth Livemint",
+    "published": "2026-12-02T06:43:20+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Bryan Johnson",
+    "source_type": "rss",
+    "title": "Honoring a Legacy: Celebrating Retirement at the City of Statesville - City of Statesville",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFZdHJGRUpEUGxiS213dGd3bGtVUTA3N1pxdzh1WjZTcDlJOWdGN1ZOcU1QSTJlRnEtY2ZUSjB0TS1PRjVWM29saElBVjhmbE91LUtTVlhwZVB2UnNxNGU3ejZBNlhzMWhpV0FVWXpWLXJ3eENyR2Jyb3Azek5WMHlTd3AzbXdsYWVrV1EwS00zdEkyTW1CR1dVUVlyU3hVc1ZacXZDX2lYWmpxY2JYNmtSek0?oc=5",
+    "summary": "Honoring a Legacy: Celebrating Retirement at the City of Statesville City of Statesville",
+    "published": "2026-12-02T08:00:00+00:00",
+    "brand": "Bryan Johnson",
     "score": 2,
     "matched": []
   },
@@ -1053,6 +410,19 @@
     "score": 2,
     "matched": [
       "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Oura",
+    "source_type": "rss",
+    "title": "The Oura Ring 5 is still at its Black Friday price \u2014 save $100 on this stylish fitness tracker - Mashable",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0blZxQ19YbEw5anU1ZDhFeXB0bk1lRmdVVF9pMVJYWDR6bXdXY0E5bmYzaG5BZUFXc1NwYjd4U01RdDhXcGg0dWlzYUdDYjkyeHhITFNVSS1XdGFKNy1lQzY2ZDRCZm5YRVdJ?oc=5",
+    "summary": "The Oura Ring 5 is still at its Black Friday price \u2014 save $100 on this stylish fitness tracker Mashable",
+    "published": "2026-12-02T11:03:40+00:00",
+    "brand": "Oura",
+    "score": 2,
+    "matched": [
+      "Oura"
     ]
   },
   {
@@ -1108,19 +478,6 @@
     ]
   },
   {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Arizona stays loyal to Luke Stevens through injury - On3",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHBfRldUa1AzWnZpeHBJbUo1cXdwRnNxSkpvTG1BWThyS1ZaMGNleXMzMDZBYTRHa1VzUnpCX29uT3dMYUtqSVl2T3hCS2kyQmtxd0VUTTUwaWdJcnRZNVNkOC1pR0twdWREUHd1TTN2dC1xc2NHRXQ5dU9IY2pIcENQVW1TMEthZ3R0RzhFNE8tYzF5S0ZmYTZrTjM0Y2Ju?oc=5",
-    "summary": "Arizona stays loyal to Luke Stevens through injury On3",
-    "published": "2026-12-02T13:27:39+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
     "source": "Brand: Neko Health",
     "source_type": "rss",
     "title": "The ultimate Christmas gift guide for wellness lovers - Luxury Lifestyle Magazine",
@@ -1130,19 +487,6 @@
     "brand": "Neko Health",
     "score": 2,
     "matched": []
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "FBI chief fired by Trump warns agents blindly loyal to Trump - MSN",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUFFQVzJVOW14QjEwNDRQeFk0X3hWZ3JkYXZxakVQVl9GZllySXA1QmdTWXZrQ3JtUUU5eGktZHp0XzJmV3BTbm81TjRrbEpCODNkclJRWHFNWEE0OUNCT2t4ODItMFAxak11UXlTY05rUVFtVF9OU192X0loUkJxRDV4a043RU93RUc3LUx1Q2kwUW41aHJBd05SYUVEZVBZN2l6Y1AwRVRaQXB0NDBKZHVQUWs4U2tVYVRiOWhGWmM3c0lRSHFpbzR0c0t0T0djU1ZGS21iN3RsSFNxLVRVQQ?oc=5",
-    "summary": "FBI chief fired by Trump warns agents blindly loyal to Trump MSN",
-    "published": "2026-12-02T14:17:01+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
   },
   {
     "source": "Brand: Oura",
@@ -1184,17 +528,6 @@
     ]
   },
   {
-    "source": "Brand: Lifeforce",
-    "source_type": "rss",
-    "title": "10 Biggest Horror Movie Box Office Bombs Of The 80s - WhatCulture.com",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaE52WTBjV3djZmFmUFE5b3UzUnFKQm5YeHRaelk4bnU3dGprMmxyYXJrS0ZrMnJBZjh6bGc2dm5SeWw1eXJUem1PcXYzOTgxSUs1RUlvWU5XVlplY1htR1padG5GNnJobXd5b2FfUVQyVlNibVlfeEYxWWhUa3ZKWmdoOVBGVjNkV1E?oc=5",
-    "summary": "10 Biggest Horror Movie Box Office Bombs Of The 80s WhatCulture.com",
-    "published": "2026-12-02T15:03:45+00:00",
-    "brand": "Lifeforce",
-    "score": 2,
-    "matched": []
-  },
-  {
     "source": "Brand: Superpower",
     "source_type": "rss",
     "title": "Yankees\u2019 newest addition has \u2018superpower\u2019 that could shake up lineup | Klapisch - NJ.com",
@@ -1205,19 +538,6 @@
     "score": 2,
     "matched": [
       "Superpower"
-    ]
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Fox contributor Marc Thiessen: \"We are loyal supporters of this president, but he is wrong on Jensen Huang\" - Media Matters for America",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWjNCM2JLN1B4MUdTM2MzWjBsdjZhbE4tZkhOMVZsay1uT2huUERicnloQkVzcWJ3QnNyWmtheVVnU3ZDczZtQ2ZQUGpKTTYtazZhaWhuOFJqeklQMjdxNW4yRXpwUWZmeTNZYnRxaWVRZnd0MDNDSHZCTDJaMlhLMlduR0luV3F4WUhkNHJEYnN0SVlYaEFXbUtNT1BWTGVKRVl3SW5aYkRzQnQ3M2xzcUFjOHZfS1dfRmtjNEs4QUwybnY3Znc?oc=5",
-    "summary": "Fox contributor Marc Thiessen: \"We are loyal supporters of this president, but he is wrong on Jensen Huang\" Media Matters for America",
-    "published": "2026-12-02T15:43:58+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
     ]
   },
   {
@@ -1286,16 +606,16 @@
     ]
   },
   {
-    "source": "Brand: Tru Niagen",
+    "source": "Brand: Whoop",
     "source_type": "rss",
-    "title": "The 9 Best NAD Supplements of 2026: Approved by Experts - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XUllhSG1VcEFyZThnRHRGSVJjcHNMQXNBVEtUdGMzY1NibFM1aDVYYXRlekctNm4tWU52b25fR21MZTduMGFGNF9XeFlTWGhac011YldCbGJkQWVNU2c?oc=5",
-    "summary": "The 9 Best NAD Supplements of 2026: Approved by Experts Fortune",
-    "published": "2026-12-02T18:11:00+00:00",
-    "brand": "Tru Niagen",
+    "title": "WHOOP MotionTrace Will Count Your Reps From February, and It's Leaving the Apple Watch Behind - Memeburn",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPclphdGhjM3F1V1o1RHNlOUJiTEhNcEJaSlZLcVN2MXVvYzUxZmdjb3d6OVUwNDBQQmVvbk5EMERPNm1MWl9ienc1YWVBcVIwSXN4WjBGUk84R2otQ2xvbzhRQlhKc0ZDbndQMHNJREgwREljYUJCV09uelRtdXIzWnRyZFJpRTYyNlljV1BQTjNjT19aR1FOYzlONjNVUmhPM1hv?oc=5",
+    "summary": "WHOOP MotionTrace Will Count Your Reps From February, and It's Leaving the Apple Watch Behind Memeburn",
+    "published": "2026-12-02T17:26:33+00:00",
+    "brand": "Whoop",
     "score": 2,
     "matched": [
-      "NAD"
+      "Whoop"
     ]
   },
   {
@@ -1338,6 +658,19 @@
     ]
   },
   {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "China\u2019s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft - TWZ",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzd4ZnJHVGlZXzRmUzRjS1IzRGRQbExJVVM2RUM0aEJnN3Bxdkhuamh1LTRoM1ByY3V2VTFxcUFYclJSd0xsU1QtRlZHXy1UV2MySzhwUkNYMmdqV0F4VzN5c04yZUEwVXpwVU1SaGJEUEJPQWVnLTJQVWVKUU1CbXAwODNWZzk5ZXV2aDVzaw?oc=5",
+    "summary": "China\u2019s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft TWZ",
+    "published": "2026-12-02T21:17:33+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
     "source": "Brand: Novos",
     "source_type": "rss",
     "title": "Care Hospice Seeks to Acquire AccentCare\u2019s Hospice Business - Hospice News",
@@ -1365,23 +698,10 @@
     "title": "New COVID Variant PJ.2.1 Drives Cases Higher Across US - SuaraGarut.ID",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XaHZSblhEUTRveF9pRFlLUW9RbnpYSDZmcUt3aWhkYkNIZjB4allWTzJhMTRtM2V4RXNsRjNTNHVNSnluQzNNR0dndzg4SnBKTlJ0dm9GaFRPQm1NVUkyOEp3?oc=5",
     "summary": "New COVID Variant PJ.2.1 Drives Cases Higher Across US SuaraGarut.ID",
-    "published": "2026-12-02T23:26:06+00:00",
+    "published": "2026-12-02T23:24:00+00:00",
     "brand": "Levels Health",
     "score": 2,
     "matched": []
-  },
-  {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Anthony Bell returns to Sydney Hobart on Tribeca LOYAL - Live Sail Die",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWU8zdkVhX01md3I5QUV1YmhUTWJOT25PazE5VFBQSHdHcXBVdHpHMDJBREFvQ2tGeVBZM2lQSzhPV2R0clc3cTdlem5WdGhHQ1FpUlRuZUhCWlAzaHJ6UnZsSm16MlZrS0NRekdGOG5GM3BaNk1tTVYwZU0wSGVZNEFVaFF4a3BnVUM0MU5kcHNqc3BtSHQ4Vg?oc=5",
-    "summary": "Anthony Bell returns to Sydney Hobart on Tribeca LOYAL Live Sail Die",
-    "published": "2026-12-02T23:26:33+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
   },
   {
     "source": "Brand: Novos",
@@ -1407,6 +727,19 @@
     "score": 2,
     "matched": [
       "longevity"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "University's Davontrae Kirkland stays loyal to Baylor through long recruiting period - Waco Tribune-Herald",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzQ2NTJRSVVuQUtTREFsZWdnSElWUU9HOWpLUHNNTG5BcFJOcktwQ01CR2NkZUtMb1FjQWRTUXN6NnRpV1pkM2ZYcmtwaTUtUnl1Ql8yX09XZlNGUnF3STlGTFlOeW9hbklJNlRER3dVb0t1ejM3bmJQRGtocmpNaVg4R01OQV92Mk5icjBOelRGZWlFVmtj?oc=5",
+    "summary": "University's Davontrae Kirkland stays loyal to Baylor through long recruiting period Waco Tribune-Herald",
+    "published": "2026-12-02T23:49:00+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
     ]
   },
   {
@@ -1438,19 +771,6 @@
   {
     "source": "Brand: Superpower",
     "source_type": "rss",
-    "title": "An AI Superpower That Can\u2019t Keep the Lights On: News Article - Independent Institute",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94UXU4LTlLQnhsaTA1cklrNHUzdU1FQVZmVHplR3FORkthUHVPTmhLOWQ4VTRTM19TY21LaEJyTGZmTkRVMmVSQkNmbTNYckVZdzRhTEU1akZSamNLYVlsTTNKRlBlbjdoQncxa0NsUU5RS2tBSjVoV2dsaw?oc=5",
-    "summary": "An AI Superpower That Can\u2019t Keep the Lights On: News Article Independent Institute",
-    "published": "2026-12-03T01:24:28+00:00",
-    "brand": "Superpower",
-    "score": 2,
-    "matched": [
-      "Superpower"
-    ]
-  },
-  {
-    "source": "Brand: Superpower",
-    "source_type": "rss",
     "title": "Mike Tomlin reveals the 'superpower' Mason Rudolph brings the Steelers after Aaron Rodgers' exit - HITC",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaHB5MGdNT3MzdUdWUzN2MDc3X050elNyM29yVkdtYTl3QTMyZlJxdFhmQklFNjFhalRCQWc4aTlmV284N3Axby1MREE3UGNxY1VYaWFiMkFDRWdSa1hVMzAzT3FDdjhLU1RnS0VxcFJWcF80ODRwMllBZEM5VHZlb0tLQndDSk5JbUZlWmFoNVQ1Y2FqREJHazgzZ0oxUGRXUWVmLVdiY3BYek5UX21JWU5sMUVLdw?oc=5",
     "summary": "Mike Tomlin reveals the 'superpower' Mason Rudolph brings the Steelers after Aaron Rodgers' exit HITC",
@@ -1475,16 +795,16 @@
     ]
   },
   {
-    "source": "Brand: Superpower",
+    "source": "Brand: Oura",
     "source_type": "rss",
-    "title": "Russia aims to become an AI superpower. Are the US and China interested in joint projects? - Defence24.com",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDNDLXk1WHNFMEhGOTRRU0lUSFAzNkM4TzhsamJOR1dSbUN3RDlxM3YwVVRtam1Zdno1V3cwRURnREc0Yng4Ni1hNXdRQl9MVUx2bU85cHZiWnhjZGR2em5rUll5dVhXMjRET1hnc2M3bUlzWlBzRHEtN0YzVUM2V1FHUjBRMmc4aWNwMVFpcjItWFowOWE0NnBmTGFzYjZOc1hETUtsMER6VXZCLUZ6MTZTb2FBbXp6UjBz?oc=5",
-    "summary": "Russia aims to become an AI superpower. Are the US and China interested in joint projects? Defence24.com",
-    "published": "2026-12-03T07:00:04+00:00",
-    "brand": "Superpower",
+    "title": "Oura Ring 5 review: Smaller design, better tracking and longer battery life - Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcENlams3cEdjWGxUU2phMVFMUHNmcFJYNlg5Z2lXdWlGSjljbHNRZ0Q1clJPejd3QjNuczZHMmg4Mk1PR0tZV0JjUnc2QUEyclQ0Yl9QRGU1M0JVTndSX1oybkU3ZkNXeHdtcklqeU54QkFTTG1USnZNOGkyMXdpVEg0N29NeU9oOE5BcUNSaUotZF9heTBoUWZrdC1zUnNkWUNhb2lJek1tT1FKZE1BSGpfdVVmWGo2dDR5eUFWclBualNjRWFZTWNDbWdjNkQ0a2tWcGd5SDNjbzgySktiNFFzM2RJUdIB6wFBVV95cUxOTlJkc01aSUU2UXJwMGN6RmpKemFFVU9rVkRaZnNLRkYxQ0pkWmlnRmUzQTJPWW1VX0lWSWJCaUhaQXg1V0VjamNQeFZhV2x2T2FtbnkyZmRqU01RZ3dTNVA4TzRrZFZUZmhYTDNSa294MXpERkZWR1BVa3JDRVplamRTQnhSSlhwUVFMNzN6dmw3VWRYMFJ1X25BYWdYbURQRFZ2aGJtX2JuOTIydkxTRkhwVGtyTjZfSWdGZ3NyXzBNd2pzenZvVkhQdzNTV3pVLXB4akNTcGYwZTc2c0IyNk9leGZjMnVidWdj?oc=5",
+    "summary": "Oura Ring 5 review: Smaller design, better tracking and longer battery life Business Standard",
+    "published": "2026-12-03T05:16:41+00:00",
+    "brand": "Oura",
     "score": 2,
     "matched": [
-      "Superpower"
+      "Oura"
     ]
   },
   {
@@ -1543,17 +863,6 @@
     "matched": [
       "Loyal"
     ]
-  },
-  {
-    "source": "Brand: Tru Niagen",
-    "source_type": "rss",
-    "title": "Niagen Bioscience (Nasdaq:NAGE) - Stock Analysis - Simply Wall St",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JdFAwR2ZSWWEtclY5WnZxOWtJUVRzd2YzUGF1UzJzTTZtT1NkLXZWMFlxZllTWm9Fdi02OWdzSW4xc01XdmgxcE1ZWElCaHVnZGhKSHdmbDgxNExQQmJYNU9xR0xNS2o3SmhWUHpaNUxiWk5URmwzZ0hxOA?oc=5",
-    "summary": "Niagen Bioscience (Nasdaq:NAGE) - Stock Analysis Simply Wall St",
-    "published": "2026-12-03T08:00:00+00:00",
-    "brand": "Tru Niagen",
-    "score": 2,
-    "matched": []
   },
   {
     "source": "Brand: Lingo",
@@ -1641,16 +950,16 @@
     ]
   },
   {
-    "source": "Brand: Superpower",
+    "source": "Brand: Whoop",
     "source_type": "rss",
-    "title": "\u2018The Hunting Wives\u2019 Star Malin Akerman Says Margo\u2019s \u2018Sexuality\u2019 Is Her \u2018Superpower\u2019 - Parade Magazine",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb3dLN1NNcTZuMGdSYVNjNk1Ranp1c2EtSTFpQmRONnh3UXZhRF9TUGtVeFZESG9GVjVOX19MUlp0WVNlZ3Vja09PYUlLenB3TTBtdElUaHRzT3J1UjVFSmtxYWVFRVRYOEtzMThPUVAzUlZuMHJVdm95VlY3b2VDckhMMTJHNVV6dEEtUHlMektYZzZld2NHOE5UMXNZX3NVQzB1RENGelBTWlV2Nmc?oc=5",
-    "summary": "\u2018The Hunting Wives\u2019 Star Malin Akerman Says Margo\u2019s \u2018Sexuality\u2019 Is Her \u2018Superpower\u2019 Parade Magazine",
-    "published": "2026-12-03T15:56:20+00:00",
-    "brand": "Superpower",
+    "title": "\u201cBoop!\u201d offers a big whoop at the Fisher Theatre - Southgate News Herald",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNG9Cb0MzV2VJZVNqandtaWZWYVhjQXZ0dFRwREdiZ1VDMzVfTTV6M2x4UGJnODlKTTNCdVRLUjFXZ0tXSm9iNm5nQWFaRk9hX1d2bmxRYnhUTnJZV3ZZRlF6aVk2OXZKTWozdmF2SHc1OVVMUmd4SGJHWkZNdGhKVWxTR0J0MVowZks1Z0c3Tm4?oc=5",
+    "summary": "\u201cBoop!\u201d offers a big whoop at the Fisher Theatre Southgate News Herald",
+    "published": "2026-12-03T15:35:44+00:00",
+    "brand": "Whoop",
     "score": 2,
     "matched": [
-      "Superpower"
+      "Whoop"
     ]
   },
   {
@@ -1665,17 +974,6 @@
     "matched": [
       "Eight Sleep"
     ]
-  },
-  {
-    "source": "Brand: Function Health",
-    "source_type": "rss",
-    "title": "Wearable Makers Push Paid Health Subscriptions - Wisevoter",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZldOamFiVEhOXy1PSlBjVk5WQnFRc2I5bTN0UzBsMmVqbVJRdHUwTUh4X1UwdU9ncXUwdE1ic0hVTUtJaEcwcGJuMkIxa1NjTVJuRlJCeXc0aE9PYWFEc1AwWURPTjB6WmxIQnBkRHltV0JRWHJMYUVwYTcyWFJVOVNXTkY0SXJuLTJxaG5UaWxTaWVvQTJTWg?oc=5",
-    "summary": "Wearable Makers Push Paid Health Subscriptions Wisevoter",
-    "published": "2026-12-03T16:30:05+00:00",
-    "brand": "Function Health",
-    "score": 2,
-    "matched": []
   },
   {
     "source": "Brand: Eight Sleep",
@@ -1785,6 +1083,30 @@
     "matched": []
   },
   {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "36 Pro Wrestling Terms You Rarely Hear Anymore - Pro Wrestling Stories",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUGJLMXZNT3hOUDdqY3JIeGhEYnRIMndWVHM4aWdvaDFOV0RvVlphWjAwZ0U1RW1HT190RHVyRzUzcTlnTmtWNmJWQjV6Y3JlaVZJU0w0TmFDNmRaN20tc2MtNXB0YTBQYXlsN2Qtd3ZXTXl3QTEtOUdELXU1bkdDTzBzX1VVc2EtRnlfc285ak5JckN5Ny00RmFsV1M2dDQ?oc=5",
+    "summary": "36 Pro Wrestling Terms You Rarely Hear Anymore Pro Wrestling Stories",
+    "published": "2026-12-03T20:48:33+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "WHOOP killers miss \u2013 Fitbit Air & Garmin grab other buyers - the5krunner",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56aDQzRFpCOEZyV1pZMTV6ZG1Qc0N0WnlhV09kN0lYSzduRUNCbXlaVTZxNThxT2w1RGdEMmNoYUc0NnJnRkZRc0drYXJkaWZhQ0NwX3pLaE1hRlZDMGpGQWNOY3hEQmtXVnVsUkotejhyZmtfT09wUFdGWVI?oc=5",
+    "summary": "WHOOP killers miss \u2013 Fitbit Air & Garmin grab other buyers the5krunner",
+    "published": "2026-12-03T20:51:13+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
     "source": "Brand: Function Health",
     "source_type": "rss",
     "title": "Wearable Devices Offer Health Management Subscriptions - \uc870\uc120\uc77c\ubcf4",
@@ -1809,13 +1131,13 @@
     ]
   },
   {
-    "source": "Brand: Neko Health",
+    "source": "Brand: Lingo",
     "source_type": "rss",
-    "title": "Oprah Calls This Smart Scale \u2018Ingenious\u2019\u2014Here\u2019s Why Prevention Recommends It, Too - AOL.com",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSFgyMXVaRFdmSEhYY3g1VG1vcHBDdDczakVjdm9wV3RJc1YzRjk1WTdLaDVqM0xSX2RfRm9uT18zVk8xcUpOUjd3dDJlaE56SktMUjR0MFdqdDM5OHdSMFlPWTJETEp3Y1hoeVpKMWtKVVNBUUFzYU11M3YycEZzc1Jlcw?oc=5",
-    "summary": "Oprah Calls This Smart Scale \u2018Ingenious\u2019\u2014Here\u2019s Why Prevention Recommends It, Too AOL.com",
-    "published": "2026-12-03T22:07:07+00:00",
-    "brand": "Neko Health",
+    "title": "From New York to Barcelona with the Cape Gazette - Cape Gazette",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NalhYTlBEQkpwWFBJSkVadXpQejR5aFhNWHNMM0VvbkhoMFUyeUljRkhqRjhpTzVxQUlGNDc2cXNIUGhtQUJxT0lrLUp3LVMydllNQzBoYk84VklaQjNjd0ViTnJqZU8yYkRraG12M1Rxdk1CLUt0YjlORXRYLTg?oc=5",
+    "summary": "From New York to Barcelona with the Cape Gazette Cape Gazette",
+    "published": "2026-12-03T21:46:01+00:00",
+    "brand": "Lingo",
     "score": 2,
     "matched": []
   },
@@ -1931,6 +1253,19 @@
   {
     "source": "Brand: Whoop",
     "source_type": "rss",
+    "title": "Fitbit Air outsold Whoop as Google\u2019s tracker shipments grew more than 110% - Mezha.net",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ2dFbEVJQk1Lcld0Q3lpak1yNG9WNEpwSklKTTRCX1pqWlM2N0VOY2hZT19JeThZWjRWeExINmlRdTdxOE04MzRZY3o5WHpPUXFvYUdBTFpUcjFQQk8zLS1CTVVtVWJtOFg1R2xnLXlpMlhwd2tLYnBJLWZNUkpTbDczaw?oc=5",
+    "summary": "Fitbit Air outsold Whoop as Google\u2019s tracker shipments grew more than 110% Mezha.net",
+    "published": "2026-12-04T08:00:00+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
     "title": "Google\u2019s $100 Fitbit Air is giving Whoop and Garmin serious competition - Android Police",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2h2WE5FT1NHTzJxWkZHTDNHdTZIcS1DQXBzb3daTHpRU2VHSkExbERuV25GdTRER2FWR0xrVTNHQ096WHdWNVZLWE5tZTRCQTl1cnVyTFljejBXUU5mcUREd0llRC1oblR6eUE1MGVxQkZHV3IyXzIzQnFiR1YtS19aRG1WbVg2LWpWbWFSbFlDQQ?oc=5",
     "summary": "Google\u2019s $100 Fitbit Air is giving Whoop and Garmin serious competition Android Police",
@@ -1955,9 +1290,9 @@
   {
     "source": "Brand: Lifeforce",
     "source_type": "rss",
-    "title": "Paul Hughes Obituary (1954 - 2026) - Wesley Chapel, FL - Tampa Bay Times - Legacy obituary",
+    "title": "Paul Hughes Obituary (1954 - 2026) - Wesley Chapel, FL - Tampa Bay Times - Legacy | Obituary",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjhDNjZkZFMyUVhEemNTaVFLWV9GZFJDTkh2ZjlOMTRjMEcyYUNPU2ZxZHhpczVfOTBrNGVNeWp2eEVWQW9PdkhNX2xzWGV0djA0QUFhMHpDNTllX19OdWRaRlU2SEJRc25qVk5uQzlqWHV1RXFBYmlQZzBMblNNLUtmdUJQQ3g4Yi1hSFUwYWt2UQ?oc=5",
-    "summary": "Paul Hughes Obituary (1954 - 2026) - Wesley Chapel, FL - Tampa Bay Times Legacy obituary",
+    "summary": "Paul Hughes Obituary (1954 - 2026) - Wesley Chapel, FL - Tampa Bay Times Legacy | Obituary",
     "published": "2026-12-04T10:34:01+00:00",
     "brand": "Lifeforce",
     "score": 2,
@@ -1997,17 +1332,28 @@
     "matched": []
   },
   {
-    "source": "Brand: Superpower",
+    "source": "Brand: Whoop",
     "source_type": "rss",
-    "title": "America wants to be a superpower on the cheap. It can't | Opinion - Fresno Bee",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLRUJrQi1JcWNrZzY4X1Rtblp1d0hMRnJCTG9LNXV0S3FZVkNabW1WbnlscUxHeWZWUjItMlM3aHg5Y2RpbXAtZnZjZWZZVDFmdEhleEczV0VfR0oyMDI0NU9LMnNaQQ?oc=5",
-    "summary": "America wants to be a superpower on the cheap. It can't | Opinion Fresno Bee",
-    "published": "2026-12-04T11:04:00+00:00",
-    "brand": "Superpower",
+    "title": "Garmin CIRQA loses out to Whoop and Fitbit Air, Samsung Galaxy Watch sales plummet - Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeUFuYUlVV3kyVFl1dThYQ3BkbGFXS0xOWlF5X3ZVN0pjSFk5RWlQMmdaRmVXYUpBUVBsYXlROUtTTzIwYW1Dbllub2NCalRpcDkzV3ZmTFlGWEpXcmFISC0tMUFYaW5mSmpnWENxZ1FpZkthSXZSS1VQMG5vdFNNYnNnS2JDbzRIYUdFTmlUQTBxbGk0S2N6dkd5TmxmVjlVd1lidkFKM0VrbmVVa2FETG0zR3VGR2xPM0tnSHAxc0xxdTVp?oc=5",
+    "summary": "Garmin CIRQA loses out to Whoop and Fitbit Air, Samsung Galaxy Watch sales plummet Notebookcheck",
+    "published": "2026-12-04T11:44:00+00:00",
+    "brand": "Whoop",
     "score": 2,
     "matched": [
-      "Superpower"
+      "Whoop"
     ]
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "Football's language barrier and 'disrespectful' stars who won't learn - Daily Mail",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDZXQVVCdXI2dTFhMHJMZ0VyUXdsUHJDbklPSVV3Tm96Ti1NYWFybVA3Z0k2aTZ6eXNqOFhZcDhvVXdGVnVDeXhJTHctMEhoVWtRVUFnSWUteW12ajExVUZia0hxTnBNcDRidXZyZkhQbGpFamlmcldMaVVjZEQ1RDhqcU1yVGVwRk1TMnNBdjN1Mk50em0yRTRmSV8zZ0ZreVowdzlUVEVlT1o2Yl9ETWxB?oc=5",
+    "summary": "Football's language barrier and 'disrespectful' stars who won't learn Daily Mail",
+    "published": "2026-12-04T13:13:12+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
   },
   {
     "source": "Brand: Superpower",
@@ -2021,17 +1367,6 @@
     "matched": [
       "Superpower"
     ]
-  },
-  {
-    "source": "Brand: Create Wellness",
-    "source_type": "rss",
-    "title": "US herbal supplements sales hit a record $14.1 billion in 2025 - NutraIngredients.com",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWRJY1A5TUtOaEt3LW00a2dzUGtyWC1vRUdlQVZwWGUydHlacTdBeDd1YldlMkYxRmpvU0VQNU1UenRmNDl3NlNsN2MwT0J4UTM1WXNheVdEbmNhTUtENFdkQmtUb1p0TDdUbzVrVVpUbWJIVzVjZDlpYUx3a0x1aXJhZjk0TnhLXzU5bXhsQ1ByZ0RsSkhKOVhqNWVzeXFLbGhKWUZMR19Tb2NsRjViNU0xYw?oc=5",
-    "summary": "US herbal supplements sales hit a record $14.1 billion in 2025 NutraIngredients.com",
-    "published": "2026-12-04T14:59:17+00:00",
-    "brand": "Create Wellness",
-    "score": 2,
-    "matched": []
   },
   {
     "source": "Brand: Oura",
@@ -2095,9 +1430,9 @@
   {
     "source": "Brand: Function Health",
     "source_type": "rss",
-    "title": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent - Leids Universitair Medisch Centrum | LUMC",
+    "title": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent - LUMC",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNanRLakNURjhrMVFSallXb1BMcmpCakZlaTFoSlgzLVBUcXR3OG4yRXZjZkhsUzBSaHptTy1NSjBZeTR3RmoxNVZUYU12OUM4VHZ0VHdfbHc0UXBkUEI4dnpBcWllQW9QanBQQXlHQjNQTHFWWlFhVGtKZHlpNm4zX2lHanZNamZyemczNlVDOGtobUUtdDFhOGFVTW9fLURlRWhGWkk1X3pVeHFPYm1RLQ?oc=5",
-    "summary": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent Leids Universitair Medisch Centrum | LUMC",
+    "summary": "LUMC study confirms important threshold in chronic kidney disease: kidney function of 60 percent LUMC",
     "published": "2026-12-04T17:12:24+00:00",
     "brand": "Function Health",
     "score": 2,
@@ -2117,22 +1452,11 @@
     ]
   },
   {
-    "source": "Brand: Novos",
-    "source_type": "rss",
-    "title": "Play the Deep Freeze on December 8 - Minecraft",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OUTFrVnAtc240aUtsby0yNmJqZVFULXNIelV0OXVZRHl3TXR5TWdDdml0T3NKbXNxWkcxR1pvMnR6RjdQYnVBWGNOM185Z0dDbVhFX1p2RGlsWGgtT0lyeExYQ3RwbFVNTHNFUGYxRmg0UHduSk1DSEV6UEVsQQ?oc=5",
-    "summary": "Play the Deep Freeze on December 8 Minecraft",
-    "published": "2026-12-04T18:47:27+00:00",
-    "brand": "Novos",
-    "score": 2,
-    "matched": []
-  },
-  {
     "source": "Brand: Lifeforce",
     "source_type": "rss",
-    "title": "Paul Edward Hughes M.D., J.D. Obituary (2026) - Wesley Chapel, FL - Hodges Family Funeral Home - Dade City - Legacy obituary",
+    "title": "Paul Edward Hughes M.D., J.D. Obituary (2026) - Wesley Chapel, FL - Hodges Family Funeral Home - Dade City - Legacy",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU9adVpLOUxvNkUzWTVtYlhWVUdmNm84QzJiRUpIMlVUWHBkWW16ekhpUmNBNlBiWGduekV2eXhDYVY3VU9PZU5NSE05ejFtRnZTNEJlTmM2dEp0dWF6VmFzZWNIYnFjeHEtTWRwc1ZLUUJVeUVPYTlnTVdlTWRFeHNmYkpRdGJtTXc?oc=5",
-    "summary": "Paul Edward Hughes M.D., J.D. Obituary (2026) - Wesley Chapel, FL - Hodges Family Funeral Home - Dade City Legacy obituary",
+    "summary": "Paul Edward Hughes M.D., J.D. Obituary (2026) - Wesley Chapel, FL - Hodges Family Funeral Home - Dade City Legacy",
     "published": "2026-12-04T18:51:51+00:00",
     "brand": "Lifeforce",
     "score": 2,
@@ -2176,6 +1500,17 @@
     ]
   },
   {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "Your Next Health Wearable Might Track Glucose and Here Is What the Science Actually Says - Trend Hunter",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNW1WMmg1RHlYdHNYTlhPRW1oUDVCTkFQSGZhVkEzSUNITktUN3huc1hTYllNOUR6WVo0QkFna09GS3h3SU1xUzdwQUpWUTQzX2tOdHdJNlptQXllcHZxUkQ0VDNJVWVZeDk0SWhtUl9nelNKVUNwaG1QMVBpY05PczYtQUtoOUU0bDl0NnNDbV9mWEw3b0xvWnppUVhmWVVYVmcwcWt2VE5iZjFmQjFRRDM5NGtKVUNDZ3NxME5VSDdrWnI3VXZrNGx0aw?oc=5",
+    "summary": "Your Next Health Wearable Might Track Glucose and Here Is What the Science Actually Says Trend Hunter",
+    "published": "2026-12-04T20:33:14+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
     "source": "Brand: Oura",
     "source_type": "rss",
     "title": "Oura\u2019s Counsel Health deal may give wearables entry to telehealth - Healthcare Brew",
@@ -2215,6 +1550,19 @@
     ]
   },
   {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "California will require human customer-service access starting January 1 - Superpower Daily",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMU85ZnlGbGlHU2ptcHVrRnFNbGJSVk1mc0M3N2VPZmRpdUhEaUdrZFp2U21vaklmSEVZaHVsbjUxRkVKNWVqSmhZMmdtSENMN3VrSU9OcENIdTAxaFhlazdSZnAyOXMxdHRiUk5BTU1uNXVCWVdlSGdMX2t3VVExQnVSSkF1SzBTa2dDdFZRbWRiVFNJejFRam9CY1RDWmR4LS15TmIyLWpiZw?oc=5",
+    "summary": "California will require human customer-service access starting January 1 Superpower Daily",
+    "published": "2026-12-05T00:23:00+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
+    ]
+  },
+  {
     "source": "Brand: Whoop",
     "source_type": "rss",
     "title": "\u201cThought He Was Going to Whoop Me\u201d: Veteran Driver Reveals Kevin Harvick Conversation Amid Short Track Racing Tensions - Yahoo Sports",
@@ -2239,17 +1587,6 @@
     "matched": []
   },
   {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Mercer County Food Bank holds last food drive of 2026 - WFMJ",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJXMGk0R3hOS0JvRTJqclRGSWZ4b0RyV1d6clVWUDhJbnhIYnRTOHF1Wml2VEVFX3ZSbXVOeXZUWEc3d0RGUUpsSUpweFpVNXJzU2Ezc251V3E0SlJDMWRLOC1lV1l5SnpIZFhhWE0zc1JkY2FoTU5pNWhGVXd3VFBYektWcmk2enlWa2Vsamc5UDlUazdMWkoydXFHMDJ4RlowNWUwS2lQZEtfLXVXMG1fLVFpWWt3RkV1SGowN1o3WUFqRXNOZHNTaV80SDBkb3FuM3FJVQ?oc=5",
-    "summary": "Mercer County Food Bank holds last food drive of 2026 WFMJ",
-    "published": "2026-12-05T04:31:29+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
     "source": "Brand: Loyal",
     "source_type": "rss",
     "title": "Tribeca LOYAL edges InfoTrack by 52 seconds in Cabbage Tree Island Race - Live Sail Die",
@@ -2260,6 +1597,19 @@
     "score": 2,
     "matched": [
       "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "NIST urges faster encryption upgrades and promises a tougher phaseout timeline - Superpower Daily",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFBmQUllUFhZcVc4QXVLbmc5ZWZkd2xFSWtUUGNNakI2eUVWXy1lQWFFTHpaZENzZGtSUklMYmMzRmJTOW0tYTgzSjZUX0JmbzhuTnhaNkVOVG5OWE1hUFctSXVPTVpvQ0JaSTZ2T0xWamhEX2dkV1dndGEyRi1DenVRZzBHWDJQdjlNbmFObF9zSHdlNE9kRTltNm9zNF9PRGl6MzhEMnVkVEVvOEJrbk1R?oc=5",
+    "summary": "NIST urges faster encryption upgrades and promises a tougher phaseout timeline Superpower Daily",
+    "published": "2026-12-05T07:47:00+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
     ]
   },
   {
@@ -2289,15 +1639,13 @@
   {
     "source": "Brand: Bryan Johnson",
     "source_type": "rss",
-    "title": "Bryan Johnson\u2019s Girlfriend Wants to Share Her Body With the World - tovima.com",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1daSlRYNDZGRzVubnJFel9DU1dQZkZrU3BaSGU5SXBGRENwRFUyNDQweVlaSHh5aGpOLU1mTkRXY1ZoejZROHo3dkdoMVF1UmpQN2c4T0xZbWk4bU93MWJra3JVSmViLVhPVFBMV1ltc0d5Vm5TRDd2R01VQ2EwQjR1VWlNb0pYRzNMV3h2RGs3cXg0T1Jn0gGcAUFVX3lxTE1ReTJkOVNua09QcEpNTGowc0NqSU0zRnBWLUJNVHFkNmJGSGpZN1lZTi05QkRpOUswX3I2Z2IyYU1jamc3U0dldGhYT3dLeEhabHlRWjZPNTBRVjNqTFpaY0h1T2FISDF0SU5sR0NPR3MxU2FfbVJhd3htWElXWXJyUnNELWJfTEVSQ3RRSHd3SkJEaHV1VFBiVm9CZg?oc=5",
-    "summary": "Bryan Johnson\u2019s Girlfriend Wants to Share Her Body With the World tovima.com",
-    "published": "2026-12-05T14:23:40+00:00",
+    "title": "Can science really reverse aging or just slow down the clock? - Interesting Engineering",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORk90OWlkc0JXbVkxQlluY09DN19pbnROVDJnaU9nT0F1Zk1nWGtSN01vRlgwS20yLUIzWUhGcjdvOTAzVGFfZjRBS2d5QkZKeHdqa1h0UzBBbWdCODREc2hrdk9MNVRNQTU5ZE0wVmNmVm1sZm5GTnZiajFGOVZrcA?oc=5",
+    "summary": "Can science really reverse aging or just slow down the clock? Interesting Engineering",
+    "published": "2026-12-05T14:20:00+00:00",
     "brand": "Bryan Johnson",
     "score": 2,
-    "matched": [
-      "Bryan Johnson"
-    ]
+    "matched": []
   },
   {
     "source": "Brand: Loyal",
@@ -2310,6 +1658,19 @@
     "score": 2,
     "matched": [
       "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "Rupali Ganguly's 'Anupamaa' taps into Gen-Z lingo with 'rizz' and 'aura'; netizens have a field day - Big News Network.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLXlNRmlZVXhKNHNLa0daMmdIX0ZsbGRROGc4cEk0cTdUWVA3RFZfcVpQRVhiQ01Zdl9wTG8wdW9nbkVvaW5NZEdHU3FOMVpxUmptOWRRekpqUVVOR0t6My0tUlBSSEt1c1Q2b1RpMUFCZDhuTFBia1dCcDdhN3RSdGRoSExwTE5keHlWYVJTb1kxYlVFUE83bXdBT2Nlai1YMVhEZ0toRFB1dG1sM1NILXB1d3FVNy1aNUppemFSbTJGbmRUN0tQSEV1SjRTN2pYaHc?oc=5",
+    "summary": "Rupali Ganguly's 'Anupamaa' taps into Gen-Z lingo with 'rizz' and 'aura'; netizens have a field day Big News Network.com",
+    "published": "2026-12-05T15:34:00+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": [
+      "Lingo"
     ]
   },
   {
@@ -2326,15 +1687,30 @@
     ]
   },
   {
-    "source": "Brand: Lingo",
+    "source": "Brand: Bryan Johnson",
     "source_type": "rss",
-    "title": "Fulton Bank announces new hire to manage commercial clients - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWZfNGI4aVU2R19VSERxWkU0WDVuRlN0b2ViMk45clBNLWhna0ItbFlFWk9wM1dubTRnUmdDWTVpZkFEZ1BWLXNkV2VIZ25sRlF3aEg3VVhRU09IUFlFMnB6WnU5UV9zS0o4R20zUVhrQWpIMDZRNXBvVFp1ZFZPNXNJRC15QnlzOUFlRlJQbHpXZVdIUU1kSw?oc=5",
-    "summary": "Fulton Bank announces new hire to manage commercial clients Cape Gazette",
-    "published": "2026-12-05T19:18:23+00:00",
-    "brand": "Lingo",
+    "title": "Will India Grow Old Before It Grows Rich? Nobel Laureate Venki Ramakrishnan Explores Ageing, Longevity And - Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOQ0NzWHk3V3J3dkVXQVdCa3d1UVJzN0NEcHJpVGZnQi1aMzg5SE1DZ2NTNjZ1QTMxUDZOcDBKYllyVVVPblh5VVJ1R0s4NG1SOGV2SnZNNGVzcnVCODJLUXJaNWJsUVFOdklUaDNSbkNQNElkTlJ2NDhsaUtOOGc4VHpLZ1EwQktNMWt6OXNxWEhIYnRxdThFbVdWLVBTdktkaEtQOHhzUDhMYktXR0d1ZkVTMWJQTzZEMGR4NE1FQUdNUDhObWVaMjhhVWVvNjJHT1psNWdDZVlwRUptTVF3YzFhdm9DeTljTXQtWmY2X1N2X2cyRVNDYXI5MnlOOXNmb0xOWHpJVTlhZ3l00gGMAkFVX3lxTE5DQ3NYeTdXcnd2RVdBV0Jrd3VRUnM3Q0RwcmlUZmdCLVozODlITUNnY1M2NnVBMzFQNk5wMEpiWXJVVU9uWHlVUnVHSzg0bVI4ZXZKdk00ZXNydUI4MktRclo1YmxRUU52SVRoM1JuQ1A0SWROUnY0OGxpS044ZzhUektnUTBCS00xa3o5c3FYSEhidHF1OEVtV1YtUFN2S2RoS1A4eHNQOExiS1dHR3VmRVMxYlBPNkQwZHg0TUVBR01QOE5tZVoyOGFVZW82MkdPWmw1Z0NlWXBFSm1NUXdjMWF2b0N5OWNNdC1aZjZfU3ZfZzJFU0NhcjkyeU45c2ZvTE5YeklVOWFneXQ?oc=5",
+    "summary": "Will India Grow Old Before It Grows Rich? Nobel Laureate Venki Ramakrishnan Explores Ageing, Longevity And Free Press Journal",
+    "published": "2026-12-05T18:37:19+00:00",
+    "brand": "Bryan Johnson",
     "score": 2,
-    "matched": []
+    "matched": [
+      "longevity"
+    ]
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "'What Keeps You Up at Night?' With WHOOP Founder & CEO Will Ahmed - CairoScene",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1ZIOWVrUjZKM0RxRHZqZFRsWjNLQ2Raa1lpUFdDOHByUEN0azIwNVhlR2Z5VkZwZHZQZXVKLWdPLThGVWxxOWVqYm4yWVp0WmJOZnRFTkhTZTdMVDg4R3EwVmJyUzJSNGRBQnNnUUlPM1dlYVQ5bHBLWTBaMmhoTkgyb2VUckJHMkJoUTNYTW9fMVBYTnc?oc=5",
+    "summary": "'What Keeps You Up at Night?' With WHOOP Founder & CEO Will Ahmed CairoScene",
+    "published": "2026-12-05T21:34:38+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
   },
   {
     "source": "Brand: Novos",
@@ -2344,6 +1720,17 @@
     "summary": "GK TEXX's Fortnite Community Events Overview Fortnite Tracker",
     "published": "2026-12-05T22:24:24+00:00",
     "brand": "Novos",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "Omdia: Garmin CIRQA Ships 400,000 in Its First Quarter as Screenless Bands Grow - Garmin Rumors",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFxcHpjVC1HUlFQSmlXdmpBRG9lNkx2OUgtM1VVOFBOeFpKd3A4dlpPcUVVa0pkT0t4U2Q1UWR2VHh1S1BYM19qRDlWdzFGUHFLUjlRTzNxM05JNE9SbUFoMEJjazhLLWVLUVptUEZ3ajN0b0g5bXc4S0pUU0dzc3dmcTlKRTdrNFE?oc=5",
+    "summary": "Omdia: Garmin CIRQA Ships 400,000 in Its First Quarter as Screenless Bands Grow Garmin Rumors",
+    "published": "2026-12-06T01:45:00+00:00",
+    "brand": "Whoop",
     "score": 2,
     "matched": []
   },
@@ -2413,6 +1800,17 @@
     ]
   },
   {
+    "source": "Brand: Neko Health",
+    "source_type": "rss",
+    "title": "Daniel Ek Net Worth - Celebrity Net Worth",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS1JCa1lWaDhTbm9FRFhqNWFvWktndmQ1dnZjTU4xV0Y5eFJLdUw2Rm1PS3FkYmhkWE5rczZtV3JkMEVjd3djYzZRUjJCd2xjb2ZweVpnZUFGNnBZdzJUZjdJVkZIbk9oSjdIWFVfcmt2QmIxM09WVkpwTVpZZk1JRW00VHdNdw?oc=5",
+    "summary": "Daniel Ek Net Worth Celebrity Net Worth",
+    "published": "2026-12-06T08:00:00+00:00",
+    "brand": "Neko Health",
+    "score": 2,
+    "matched": []
+  },
+  {
     "source": "Brand: Bryan Johnson",
     "source_type": "rss",
     "title": "You Control the Effort, Not the Outcome - Aish.com",
@@ -2420,6 +1818,28 @@
     "summary": "You Control the Effort, Not the Outcome Aish.com",
     "published": "2026-12-06T08:47:59+00:00",
     "brand": "Bryan Johnson",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors - Fierce Biotech",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdWRqZUJBUURuclMyOXdPME9QMEFkSHY2WENPWURFWWZ1WWpuM1p2M0h5Rk15MnFoanBPZGFtUmk0QVJVRGl3UHlNUEt0NDdYNnBqM1VWd1VKZXN4WnRXbUhJZ25iSXJqbUQ0blZXa3V2Yzl0UlF3c0gwdmo0VE1ZQlp3NHhkNDAwUmV0cUNHTUFJZVhhZGFfYzV3cVJtT2hiQ0w2SUdTSTJvNkdLUmJFcHNPUWlaWnR4NDBwMU13aw?oc=5",
+    "summary": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors Fierce Biotech",
+    "published": "2026-12-06T09:29:51+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Don't Die",
+    "source_type": "rss",
+    "title": "KARM culinary program goes beyond job training: 'We want you to thrive' - Knoxville News Sentinel",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaTZrMzZzbnJxR01Hd0Q0R1pTVnJWaUl5bGtvcGY2bWtNV1VMU21XWlc3WThpbTdWd2Vza2RZMTRiWGtuZTRPQWpZNFAtQmluRFRBRFRRUjU0RzcydEFEVFZ5eXlkOTdXdjNYQmNxbkVxLUY5eTJIR3Vwb1pBa0d1aTJXX2owNXQ4eEpWSERXZ2ozQ0xmTV80YzhtQ2YyYWpaU1AtNklzQ0VmT0ZCUHhRZWZHbGRuaTFuRTh3Y2szb2pNamVpMGJ2SURBS1dCOWI0MkNwcUoxNA?oc=5",
+    "summary": "KARM culinary program goes beyond job training: 'We want you to thrive' Knoxville News Sentinel",
+    "published": "2026-12-06T10:05:00+00:00",
+    "brand": "Don't Die",
     "score": 2,
     "matched": []
   },
@@ -2435,17 +1855,15 @@
     "matched": []
   },
   {
-    "source": "Brand: Bryan Johnson",
+    "source": "Brand: Don't Die",
     "source_type": "rss",
-    "title": "'Female Bryan Johnson\u2019 reversed skin age by nine years - this is exactly what it took - Indy100",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXhWc085alNjUi1uMWlXTWk3eHdLeXV3dHpmaWI1WlA1RDhIa2d5V0pxWGQxTU1HM1ZuQk9uRFZKLXZPQmtJWHJWM3VFNmRpTzhOUUNjbWh1NUl1Tnd4VXlyR0lSd29sTFpKVHZ6S21Nb0FDZ2ZVQ28tSnphQTk3WTNHX2hLTUloQk1PeGFmM1ZMQkNmalE?oc=5",
-    "summary": "'Female Bryan Johnson\u2019 reversed skin age by nine years - this is exactly what it took Indy100",
-    "published": "2026-12-06T12:04:58+00:00",
-    "brand": "Bryan Johnson",
+    "title": "These are the 2026 cookbooks we recommend \u2014 and one that we don\u2019t - Chicago Sun-Times",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGhqTWxrenF5N1hadGtTcENlcWdKZWxmTmZRRmI4ZHlISEpUOXVpaXM5Y3k1RmtUdzR3bDhoR2xXdTBQcHVNWE1DU2w5TmsxU0JqVk45NHlyYUR6dU9FRUtiOHlVU3RLN25DOHVzOWc2V1RETkpfRTZfaFRQVGRmOVlKdHBXbkJxUzNybGJ6dnhJcmJpMmx2U1RYOHBPYUx2?oc=5",
+    "summary": "These are the 2026 cookbooks we recommend \u2014 and one that we don\u2019t Chicago Sun-Times",
+    "published": "2026-12-06T11:30:00+00:00",
+    "brand": "Don't Die",
     "score": 2,
-    "matched": [
-      "Bryan Johnson"
-    ]
+    "matched": []
   },
   {
     "source": "Brand: Don't Die",
@@ -2483,17 +1901,6 @@
     "matched": [
       "Whoop"
     ]
-  },
-  {
-    "source": "Brand: Don't Die",
-    "source_type": "rss",
-    "title": "Raz-B Says Fellow B2K Members Have Been His 'Rock' After Son's Death - NewsBreak: Local News & Alerts",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWpJVHVYZ2xORXJ3U2lCUXdQQmFreDNmcFFnRFB1enZBeFZMYkxHZWlfT0Q4N0FjaklSaklubjJab0xvQ1hSVzViQ0cxcHdySFJLQVlQa1ZrVXRBRkc1YUNUM3duNm1md0hXMUdfb2FNc1g0OFZtSGpzLURBUEFhaUdOZVJWUHBNV2poSVlSS1RVd3YyZzV4RU5KSkRzM19xSkhXdDBhaU9BZXJnTTB4eXZtWWtuZ29BWFJjdVppR1dkZw?oc=5",
-    "summary": "Raz-B Says Fellow B2K Members Have Been His 'Rock' After Son's Death NewsBreak: Local News & Alerts",
-    "published": "2026-12-06T17:39:42+00:00",
-    "brand": "Don't Die",
-    "score": 2,
-    "matched": []
   },
   {
     "source": "Brand: Superpower",
@@ -2546,11 +1953,35 @@
     "matched": []
   },
   {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "Guerrieri wins 138-pound title at Southern Slam - Cape Gazette",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVV1X2FaUUk5VUxDeVZ0cU9FTllMZG50VHRiQ1d2YjR6TklEeWxmTlNyaU9kdUYzdWJSMnNUcm9IeU5tT0lfSDRrZEhPdmc4Q0EyMjNJTzdVRkV2Tmpyb05ydkxDTnpOUzlrell2SWFqbGJBNWxYc2EtTkFQVjZhZUU4eXJCUW1pZ1ZjUm5EdWo?oc=5",
+    "summary": "Guerrieri wins 138-pound title at Southern Slam Cape Gazette",
+    "published": "2026-12-06T22:10:31+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "CIA Director's Vision for America's Superpower Status - The Daily Signal",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoc2ZTQ3NmV18tR2E5cnVxREJRUDhDbk5tTVU3ZWhobUhtalNHamxjaGtGcjBUclpwS1lhQjFHOU0zOWFubEZtaV9jVF94djVLY2xLYUU2UVpnSTdhVHNPRXFHWG42eFhHdGZVb1hoZy01eHJLOXU0ODJzcw?oc=5",
+    "summary": "CIA Director's Vision for America's Superpower Status The Daily Signal",
+    "published": "2026-12-06T23:00:00+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
+    ]
+  },
+  {
     "source": "Brand: Loyal",
     "source_type": "rss",
-    "title": "Peoria bar owner stays loyal to Bears amid stadium debate - Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLVZpaFEwbTh1NDNpSzcwaW80Z1BXYUotUEhwNy1FanQ5TnF5N3NTNFZ5RURQcHJxaFV0SzF2Q0ZHUXJaU0c5ZUdjVDJSUDNxc0FYc3AzR0dYUnhmUkJrZlV2SERfYjUtR25QdDczVXBRZk9CS1lzVmkyNFNDQ2NKZmJWOEVicGo0?oc=5",
-    "summary": "Peoria bar owner stays loyal to Bears amid stadium debate Yahoo Sports",
+    "title": "Peoria bar owner stays loyal to Bears amid stadium debate - CIProud.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOGNyY0M4bE96RWQ3ZzhVbXo0ZTIzaGhzbXYzYTFpS1ZKNW9PZzdMT01UMFNORWFqSEFDdHhHb3dzdHNoaU9NVTdoT1FzV0JEclFSSXVkRUtGV3lFWFZNc3ZsWDl2T0tPQW9uRWpyd2ZBd3VHSmV2RWhWWnU5eXhSMWsyVkdZNU5pUS1YazNR0gGTAUFVX3lxTE1xMFNudHRxSUlSc2N1dHZRNUN4c0l3eW9YV2hMZ3ZhVHFXODBncFJiZzhwT0tENTNzWWd2RFB5ZXB4Z3pBRlE4blNIa092STg4Q3ZWLUFGRTNsdmJjaDlDLVNodjNCcjBLWXJlTENLZG9kLTgxdU1TZVdYczZ2NzFIUXgyM0hKaU5FZ1JtR0kzWUJQdw?oc=5",
+    "summary": "Peoria bar owner stays loyal to Bears amid stadium debate CIProud.com",
     "published": "2026-12-06T23:12:31+00:00",
     "brand": "Loyal",
     "score": 2,
@@ -2583,6 +2014,19 @@
     ]
   },
   {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "Guardian finds unlabelled AI music across five major streaming platforms - Superpower Daily",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQjFfaGt4YmZOQ1FYQUxpN1NPV1JnREludEFEMHVYbFdvZUFuaEg0bmt0SjlGU0c3QTBINXNiMGxXTm0yQ0REd3YwcW1reUpINzMxUng5UEVPYWRFZFFMNUVqOWw5MnZkMmpiMEk3XzBhdW9CUjczMXpGRDQxcWdDVF9rdHpINXhTaWdzeWk1UTNyZ0g1SmQ1dXFLTXh3bk1jMzk2cm4yc2pKUQ?oc=5",
+    "summary": "Guardian finds unlabelled AI music across five major streaming platforms Superpower Daily",
+    "published": "2026-12-07T06:12:00+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
+    ]
+  },
+  {
     "source": "Brand: Don't Die",
     "source_type": "rss",
     "title": "Arrival of Fury family gives boxing club a 'boost' - BBC",
@@ -2607,9 +2051,9 @@
   {
     "source": "Brand: Don't Die",
     "source_type": "rss",
-    "title": "Beloved actor with incurable cancer shares new look: \u2018Ready for the supervillain phase\u2019 - AL.com",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXVmWUZmN3FBREk4TFFla0pSTFFTTnRFN24zYWl6a3FSQVJzU1h2YjdLTTdERS1aOWZxeUdKajVLOWNFT3pLWnJhX1ZpWE5DNk95UlpoazBVM19JZ1N4MnloanpGWVlqMnR3TFlBOE1jb3B4azk1bnhJdjdOYTBqdXhuRTIwTkZTOXpmMzhGd0hGSEx4T0ZVTUdSVzBpQjFHNXNTUjhLeGFkV2NHYjNqU2RfNmwwRlpDYnhTYXln0gHSAUFVX3lxTE5oZ2tzS0t3d1NIakdzRl9yRmk3WTVWcU1IZnhFeHRsUDh3TXllNUl4Q2R3ek5WOTRQQm0yTk10VWtwMTExTV8wa1FQMVFPZi1QeHRNUzE0WVFqdnB3S0FpUG4tSzA3UkJEN0FIRWJOMk15ZU9XcDFNMnN0QlJKT2VlbHQyTEpka09HTnNQVnJvR0pYU2tLblYtaXNTeGJtWTAxTFM2RG53SXpNSTNnNFE3VGxONTBSSm8tNzlaSTdTZG1wbDlseFh0dXQ0X3RBa3huUQ?oc=5",
-    "summary": "Beloved actor with incurable cancer shares new look: \u2018Ready for the supervillain phase\u2019 AL.com",
+    "title": "Beloved actor with incurable cancer shares new look: \u2018Ready for the supervillain phase\u2019 - Lehighvalleylive.com",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTUxuejFDQWR1Q3Q1Qk45SEJqTk9pMU8xOWZndmpNZFBrcXlrcm5GOF9zcTlOSEpPRUc2eU92d1dISkpNOUlxNUJocnI1a1RWWlNBMlk5M0owYzVJTzBKZmsxZ1VQSEhtRk9QNUV3RnRmM1lQcFh2QXAzb1Q4ZTBjc1ZMeEsyNktrc3NSeS10ZnFTTmFtbUZLaE5RNWh2OHhyUVhuT3R6LXFvSUtWeEg3c3ZPaWwxaXBMUUdUMDQ0aTdzelhZNXBUSWFObWdhNW1raVYwTW9iNk4wZS02?oc=5",
+    "summary": "Beloved actor with incurable cancer shares new look: \u2018Ready for the supervillain phase\u2019 Lehighvalleylive.com",
     "published": "2026-12-07T10:00:00+00:00",
     "brand": "Don't Die",
     "score": 2,
@@ -2642,19 +2086,6 @@
     ]
   },
   {
-    "source": "Brand: Loyal",
-    "source_type": "rss",
-    "title": "Chamber releases Holiday Gift Guide as part of Loyal to Local campaign - Northwoods Star Journal",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjFIdVdfRV85UElpdTh6YUFSSnM5ZXlIejVrQTJ6RXUtdEExS25sQlItTTJTb1N1NWVuejlJUjVHeVNVY2I5VWlCTDZSVU0tOURFQ2hGNjR2MEtaRUlPa0FvaEZYb3NpczltcjFfQnI2RlNSOWUtY0gwblE0Ri1UVUZmYktJVnhOS2ZFd092dVVQUm8yUjhOVmFVNVVGVjVGSndpeG9DS1pGTHBKeEU1MENsNEdhdw?oc=5",
-    "summary": "Chamber releases Holiday Gift Guide as part of Loyal to Local campaign Northwoods Star Journal",
-    "published": "2026-12-07T12:00:00+00:00",
-    "brand": "Loyal",
-    "score": 2,
-    "matched": [
-      "Loyal"
-    ]
-  },
-  {
     "source": "Brand: Don't Die",
     "source_type": "rss",
     "title": "Don\u2019t Die for Nigeria\u2014Live -By Prince Charles Dickson Ph.D - Opinion Nigeria",
@@ -2668,9 +2099,9 @@
   {
     "source": "Brand: Don't Die",
     "source_type": "rss",
-    "title": "Nvidia\u2019s Challenge: No One Wants to Work for a Hypocrite - www.culpium.com",
+    "title": "Nvidia\u2019s Challenge: No One Wants to Work for a Hypocrite - https://www.culpium.com/",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nRGRXbWRlU193VVB4bmpxY25pN29sREFpUTBqU202Nm5rWFNYSmpKSHFsdUhFNkRLSnM3WmFIV2tyTmpsZDAwMXU5TWhpMWRGa1BsTkJoMER4blduckN4NkotYjRoRVQtcDI4?oc=5",
-    "summary": "Nvidia\u2019s Challenge: No One Wants to Work for a Hypocrite www.culpium.com",
+    "summary": "Nvidia\u2019s Challenge: No One Wants to Work for a Hypocrite https://www.culpium.com/",
     "published": "2026-12-07T12:30:42+00:00",
     "brand": "Don't Die",
     "score": 2,
@@ -2692,6 +2123,17 @@
   {
     "source": "Brand: Lingo",
     "source_type": "rss",
+    "title": "Sussex Tech alum donates $500 toward senior scholarship - Cape Gazette",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lTnQ3Rjh3SVJBeVBYQ05uS3JkdGdPOV82REdLMjdvVEpsT2JxNzZMYUZyRlZNYlVqQ2E5SUZ5dFBUWUthb3lMbjhFQzg4NHhCM3MzbVNMM3ktdjA2ZFJ1WVpSYk1kcXJGcmQ0?oc=5",
+    "summary": "Sussex Tech alum donates $500 toward senior scholarship Cape Gazette",
+    "published": "2026-12-07T13:02:45+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
     "title": "'Anupamaa' Dialogue Writer on Viral Gen Z Lingo Scene: 'She Has Been the Most Vocal Feminist in Pop Culture' - IMDb",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zbUJXc0JSMnQzcnVoc0tVek1RMWlqUTh1cVh4aGpVdmhRallENk50cExRR2RFeVpFakFTVFc0dVRDMEktanhpWl93dGlOMU03MEEwNDJwNWxVMFNDbW10MmVNX3pBcW8?oc=5",
     "summary": "'Anupamaa' Dialogue Writer on Viral Gen Z Lingo Scene: 'She Has Been the Most Vocal Feminist in Pop Culture' IMDb",
@@ -2705,9 +2147,9 @@
   {
     "source": "Brand: Neko Health",
     "source_type": "rss",
-    "title": "14 Best Wellness Gifts for the Holidays 2026 - Grazia",
+    "title": "16 Best Wellness Gifts for the Holidays 2026 - Grazia",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXJtWVlPWjRmX2JSRDZKY0lKSExKVEc4cFB5bWY0MjBFaFFYb2lwYmFvUS1yazR5MW11a1NCbU5yRkJDU3MzYWZabTRfa1M5UU5iZEZUTjdVWEZYd0Z5OHIxWXdBUUVzQVh5Ni0xZHEtbXpNNDFFS0t6VjBFNWFXdHlKM1k?oc=5",
-    "summary": "14 Best Wellness Gifts for the Holidays 2026 Grazia",
+    "summary": "16 Best Wellness Gifts for the Holidays 2026 Grazia",
     "published": "2026-12-07T13:56:22+00:00",
     "brand": "Neko Health",
     "score": 2,
@@ -2738,17 +2180,6 @@
     "matched": []
   },
   {
-    "source": "Brand: Lingo",
-    "source_type": "rss",
-    "title": "Marshland Moment - Cape Gazette",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05cUZWZWo5NG52VzlVWVR1ZEpvLUg1Q1dYbWhWY1NuUy1nVG4yX2l4alN4alE2Q1pUMlBNdzdrWFZrVVdyWDM3LXdXOC1PN1IyZ1RPcFFaZnpoSTFSS2xnM01yQUctNkp1eXRN?oc=5",
-    "summary": "Marshland Moment Cape Gazette",
-    "published": "2026-12-07T16:32:46+00:00",
-    "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
     "source": "Brand: Tru Niagen",
     "source_type": "rss",
     "title": "Tia Mowry Is Thinking About the Long Life Ahead of Her - Essence",
@@ -2771,17 +2202,6 @@
     "matched": [
       "Bryan Johnson"
     ]
-  },
-  {
-    "source": "Brand: Function Health",
-    "source_type": "rss",
-    "title": "Vinted Eyes \u20ac16 Billion Valuation - Dealbreaker",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ya1d2SnFyQTZva2pRU1cxQkVXV3FOampPb2dSN2NNLXdCTDBXMkhmSVVqN1BEek5YOWxHQnNtWGJMWkRrVVA2VFlUT2tlaXRUSGJjTG9tdVZLSVlVRnBqbEJSTUdSWmRqcUhlbVlDN3B6UQ?oc=5",
-    "summary": "Vinted Eyes \u20ac16 Billion Valuation Dealbreaker",
-    "published": "2026-12-07T17:30:00+00:00",
-    "brand": "Function Health",
-    "score": 2,
-    "matched": []
   },
   {
     "source": "Brand: Superpower",
@@ -2819,6 +2239,19 @@
     "matched": []
   },
   {
+    "source": "Brand: Oura",
+    "source_type": "rss",
+    "title": "Healthcare Dealmakers\u2014CVS Health's breakup, Oura's $625M virtual care purchase and more - Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMVU1cHhxbldFZ3FJQXZHdTF3S2FXZU53Rkh0Wk5JRVhReXYyQldvdVhpcmJHcXRqS2FPQU5WMVl5a2RfQWxkOEJIUWtreTFyS1ZQQnFYd1IyWm8yU25IVzJRNE9aOWs4bnRTYXJSc3JMSE5BLTYycWtPaXR0cWxKbEZOV1o0Vll1dHdkVlFibEo5bTNPQ1QtZWtaV0U2TXRQZU5yeFhORWJNM3FiQjJIb3NpYko1eVNXcFREaE9fOVU5QQ?oc=5",
+    "summary": "Healthcare Dealmakers\u2014CVS Health's breakup, Oura's $625M virtual care purchase and more Fierce Healthcare",
+    "published": "2026-12-07T18:22:18+00:00",
+    "brand": "Oura",
+    "score": 2,
+    "matched": [
+      "Oura"
+    ]
+  },
+  {
     "source": "Brand: Tru Niagen",
     "source_type": "rss",
     "title": "\u2018Chicago Med\u2019 Star Marlyne Barrett Dies At 48 After Brief Illness - Essence",
@@ -2837,6 +2270,28 @@
     "summary": "Experienced massage therapists join Rehoboth studio Cape Gazette",
     "published": "2026-12-07T19:32:59+00:00",
     "brand": "Lingo",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Novos",
+    "source_type": "rss",
+    "title": "Get 826 Palpite Free For Android - App Store - Prefeitura de Lorena",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5X1VOclJxaXEtUzVkZnNGOXRBU2lETlJqdWRseXNhb0xUc1ZZajkta0hHQjNyaVBiT2E3cDY4d1RVTEk3clZkeXV2aVRGX195UlpVeG1RVGpreUFzTklIeDQwU3UxRktOLUNIV0o5ZEJEakJaY3ppZENBTQ?oc=5",
+    "summary": "Get 826 Palpite Free For Android - App Store Prefeitura de Lorena",
+    "published": "2026-12-07T19:36:47+00:00",
+    "brand": "Novos",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Don't Die",
+    "source_type": "rss",
+    "title": "Christia Visser, the Tess actress Netflix\u2019s Tuiskoms casts as the other woman - Martin Cid Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56RUlVaE9Xc1hrR1RUN19pdDEwTGhxb1FmRjB3UGRFaTBRelVnSVBZdnVhaHNsNXRHeDlzZjlmZG9IQlZhU2FEUlRwMlg4dVhCX2I4ZWdaWm1iVWlMVHc?oc=5",
+    "summary": "Christia Visser, the Tess actress Netflix\u2019s Tuiskoms casts as the other woman Martin Cid Magazine",
+    "published": "2026-12-07T19:59:10+00:00",
+    "brand": "Don't Die",
     "score": 2,
     "matched": []
   },
@@ -2878,6 +2333,17 @@
     "matched": []
   },
   {
+    "source": "Brand: Don't Die",
+    "source_type": "rss",
+    "title": "11 Months After Ahn Sung-ki's Death, Park Joong-hoon Says Grief Dried His Tears - \uc2a4\ud3ec\uce20\uc870\uc120",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpWVlZGcTg1Z0FkVHpfWGI0T3RuVkI1ai1JanhycUJYWXd6eVRoTEt0WWExeC1UT2VfejROWS1WdmpvSjlVYnR6V3J3STFqam1rX2dLOG16VmVuNUZEcEcyamxmWkszX0ZtekFSVnRfUjlDVUtSRGl0TU5UUl9iRGR4RQ?oc=5",
+    "summary": "11 Months After Ahn Sung-ki's Death, Park Joong-hoon Says Grief Dried His Tears \uc2a4\ud3ec\uce20\uc870\uc120",
+    "published": "2026-12-07T22:02:27+00:00",
+    "brand": "Don't Die",
+    "score": 2,
+    "matched": []
+  },
+  {
     "source": "Brand: Lingo",
     "source_type": "rss",
     "title": "Your new Home Awaits at 6 Blue Heron Dr - Welcome to Pilottown Village! - Cape Gazette",
@@ -2889,17 +2355,6 @@
     "matched": []
   },
   {
-    "source": "Brand: Neko Health",
-    "source_type": "rss",
-    "title": "The Art of Gifting: The Wellness + Beauty Edit - graziamagazine.com",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeEJnMmU0bUlacDVENDM2OWNIa1dpSE1ydzNWRE1WZ181SkV2MTI4NXlqQ2k1YUVEV21RN2psNmdLdklEQTdzWkkyRUJXb1BKNDVTMVlDZWt6SEFrd2pwR0JKcHZvV09HTktFR2ROTlFLX0lBNjNLQ3ZUbmtMOTRJVFBvRWNUbG9PcGw0?oc=5",
-    "summary": "The Art of Gifting: The Wellness + Beauty Edit graziamagazine.com",
-    "published": "2026-12-07T22:30:01+00:00",
-    "brand": "Neko Health",
-    "score": 2,
-    "matched": []
-  },
-  {
     "source": "Brand: Lingo",
     "source_type": "rss",
     "title": "Beebe foundation announces promotions, board changes - Cape Gazette",
@@ -2907,17 +2362,6 @@
     "summary": "Beebe foundation announces promotions, board changes Cape Gazette",
     "published": "2026-12-07T22:33:05+00:00",
     "brand": "Lingo",
-    "score": 2,
-    "matched": []
-  },
-  {
-    "source": "Brand: Neko Health",
-    "source_type": "rss",
-    "title": "The Case for One Medical Record per Patient - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkJsSHFKVEdDRk03aFB3VzRHUW5abzdsVm5aRVdRbHpLZmt3WEJkeDdtYVhjMjdIWTF4LU9INFVwY29EaThjVXdkQVplYWZTd2dTOGlyOTQ2djRCUHFuZm9ySWRjS0tzQVh4YVp1d2JIVWZ0RUp6WHBjb2tDNFVPNzc5SWU2NTN2ZGhVRGdSbklVcDNFaklNVEtzd1dudENLR2pRWW5hX2lsUQ?oc=5",
-    "summary": "The Case for One Medical Record per Patient WSJ",
-    "published": "2026-12-07T23:00:58+00:00",
-    "brand": "Neko Health",
     "score": 2,
     "matched": []
   },
@@ -2955,6 +2399,450 @@
     "summary": "Anthony Mackie on Sam Wilson and Steve Rogers\u2019 reunion in #AvengersDoomsday. Facebook",
     "published": "2026-12-08T00:00:01+00:00",
     "brand": "Don't Die",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Don't Die",
+    "source_type": "rss",
+    "title": "Indigenous deaths in custody jump to record level in Australia - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CaEJoaTRaWmQ0Y3hLXzBwUUtuZkVlR1dSckdfejRoaU9DMGZEWGE5UEw1Q2FFajdDU2huRW8tNVkyV3podTlXdXAtVzFfMF8tUUNscTE5TVBUUzQ?oc=5",
+    "summary": "Indigenous deaths in custody jump to record level in Australia BBC",
+    "published": "2026-12-08T02:28:45+00:00",
+    "brand": "Don't Die",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Levels Health",
+    "source_type": "rss",
+    "title": "Sacramento flu activity reaches high levels as cases rise across California - KCRA",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfRldCLXItbGhiTnpvdzlJWXNLTjFNdHFuZUJydHptVWJka2xsRFQxZ3VhZUJqVTd2ejVaRHBoa3ZYVXpiWVlTaDJzUXpxb21qWGwtOG5qREdYa19zSnhtNUtsSjdrNUhENEMtMG1uOEkwb1JCelZqOHRXV3dVdw?oc=5",
+    "summary": "Sacramento flu activity reaches high levels as cases rise across California KCRA",
+    "published": "2026-12-08T04:55:00+00:00",
+    "brand": "Levels Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Oura",
+    "source_type": "rss",
+    "title": "Best Christmas Gifts for Women 2026: LED Masks, Oura and More - Rolling Stone Australia",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BbktOc1NOcEwxcEhieVNEWU5hdS1sQ1l4MFpkeFN2bENqOU5rTzMwME5jcWg5LURXdUNPNmQwR285WE1rS1BZSTdOZmpvQQ?oc=5",
+    "summary": "Best Christmas Gifts for Women 2026: LED Masks, Oura and More Rolling Stone Australia",
+    "published": "2026-12-08T05:26:40+00:00",
+    "brand": "Oura",
+    "score": 2,
+    "matched": [
+      "Oura"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "Tribeca LOYAL smashes SOLAS Big Boat Challenge - Mysailing",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGpPTFdlVWljU2xkMlNiMUxKU2RKdGZ1Qk13Y3BwdEZPTU1raTliUTZ3TERZak8xYjdEempzUGxuQ0RGNmZRRE5rUUxTTUpEakdqbFZEUEE3NVRrVVNiY3VzZHRNeWZFNERBX29xNjRKZmJ0bjZvMTFodWNDQk1FMUZR?oc=5",
+    "summary": "Tribeca LOYAL smashes SOLAS Big Boat Challenge Mysailing",
+    "published": "2026-12-08T06:59:01+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "Tribeca LOYAL leads all the way to win SOLAS Big Boat Challenge - Live Sail Die",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGpiaU5fcHFMTXRmRmtQd1E5QUZneGYwSG45VWxheUh3RmozRDE0S19vVHhZVEJiVGNMcGNvMzRVcjBLZmZjOEtaUEtnZVNCUnhsdm9zTF9WdnNULWFGMVJySWwzSDZGelVQb1daelhFZDJUcElLb3J1eEYyWWVMY0xFTVVQRzF4aExpSGFOUHZYNE1WLUE?oc=5",
+    "summary": "Tribeca LOYAL leads all the way to win SOLAS Big Boat Challenge Live Sail Die",
+    "published": "2026-12-08T07:49:32+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "Bell rings early as Tribeca LOYAL smashes SOLAS Big Boat Challenge - Sail-World.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYy1qcFRWNEFGZk5STk9sWnpZalR1ZUVNUndlWE5ycHRRREVYZGVNc0lqYkMtenRCQ2g0X3pqNnpNajl0R2t2Vzk3SVdBWFp3LXp1VFlabXFzWnk4cVhsc01PN2FZRnVhYnFZWDRmbXgxanZwUl9NamVyZ1VRc2N4MW1uaGE3ZWpsNXFISzZR?oc=5",
+    "summary": "Bell rings early as Tribeca LOYAL smashes SOLAS Big Boat Challenge Sail-World.com",
+    "published": "2026-12-08T09:40:00+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "Turkish Ex-Justice Minister Bekir Bozdag, Loyal Ally of Erdogan, Dies - Balkan Insight",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlRnOEJHQlkxbGpCTW5aZklRWWFXX1pYMTZMN2xhOXBneWpxNEVwZFRKVkZfQ3lxdklab0xubUlsY0t6TnREN0pUUlRpSUx5OS1CRG5HQkhZRXFXeUdpNFQ4NHFBWnRTZHl6OUZvTkxyczQ5SzNWeWlPR1oyTUEyVGlDMUg3aU5Mek03QjNkN25IQVRZczY4X09sN0I5X25lV2VNaC0xQ3J2U2RO?oc=5",
+    "summary": "Turkish Ex-Justice Minister Bekir Bozdag, Loyal Ally of Erdogan, Dies Balkan Insight",
+    "published": "2026-12-08T09:56:43+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "A year of epic proportions: WHOOP 2026 Year in Review - WHOOP",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LVl9wNEdfc1R5Q25uUVhYa1VpektOZ1lOejVWemdpUl9yemp2ZWkxTlBqMXZRb0syc2dMSFF1a0pWZTNwaWVjM1hETUtrNEJ2Vk84aDZoNU1tS2l5d1J0V1JPcG9NcUNWVWF2UklmTkEwQQ?oc=5",
+    "summary": "A year of epic proportions: WHOOP 2026 Year in Review WHOOP",
+    "published": "2026-12-08T10:07:30+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
+    "source": "Brand: Neko Health",
+    "source_type": "rss",
+    "title": "The Case for One Medical Record per Patient - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkJsSHFKVEdDRk03aFB3VzRHUW5abzdsVm5aRVdRbHpLZmt3WEJkeDdtYVhjMjdIWTF4LU9INFVwY29EaThjVXdkQVplYWZTd2dTOGlyOTQ2djRCUHFuZm9ySWRjS0tzQVh4YVp1d2JIVWZ0RUp6WHBjb2tDNFVPNzc5SWU2NTN2ZGhVRGdSbklVcDNFaklNVEtzd1dudENLR2pRWW5hX2lsUQ?oc=5",
+    "summary": "The Case for One Medical Record per Patient WSJ",
+    "published": "2026-12-08T10:25:54+00:00",
+    "brand": "Neko Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "How Whoop is looking to prevent wearable data overload - Modern Healthcare News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXI1VWRMZkRSZmp6WFhhWkVpalZoZVJKWFRLZ3lDYVV4WkU4bEtBOFNNUHVoeW5MWWNsX3BDZVN3aGRNRzQyRVdXZkVYLVY0SnZxdW4yUk0wdjFTU1Rsb0hOOGpSc1NDelg5UXlWN2g3N2JkMmNORnhJVHBGdUFLUUxmcGxDQmQwcHRHS0RR?oc=5",
+    "summary": "How Whoop is looking to prevent wearable data overload Modern Healthcare News",
+    "published": "2026-12-08T11:04:13+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
+    "source": "Brand: Neko Health",
+    "source_type": "rss",
+    "title": "Reimagining the Future of American Medicine | WSJLI - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEdvNndPOTlCSzltbldyVjJvWkh4ekFZNExncDdfQXl0alhTdnJheFFYc2loVUFxNE9mQ2ppTzZwdTVBYXUyUmxIbGNCbVFveTRMSFZqN1ItcjhmNXotZkhHMW50UE9jYkNLN3E4Q2xuUno0eGZ0aEJnS0EtcTRMUmxmRkdCZFBNZFp3b04zWi1Ma3pGNWtOaEUxWl9QUFV3bVl1QnBPWlk3TGJLeWdUVkhB?oc=5",
+    "summary": "Reimagining the Future of American Medicine | WSJLI WSJ",
+    "published": "2026-12-08T11:30:23+00:00",
+    "brand": "Neko Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "I\u2019ve worn Whoop for four years and its 2026 recap had a few surprises - Gadgets & Wearables",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUS2JVMnZMT3VUckl3UEZrdE0yVm1QTEFjNlFMVGV1ak5GY3BYZmpyckRUNVZpbGIzbTZDcG83cVlmRThLSlZWMmV2S29XRmMzNnBTdUgteEEwZVdFby12TlBweFZmWU9ZcV9HQ3pFdHFHdzRDSHN0SQ?oc=5",
+    "summary": "I\u2019ve worn Whoop for four years and its 2026 recap had a few surprises Gadgets & Wearables",
+    "published": "2026-12-08T11:35:29+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "\ud83d\udc36 Playful & Loyal Dogs Ready for Adoption in Bowling Green - NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLTdvU1FpcjBYS05OTWRJWUEzR2ZXTEUwRk9WWjVfcHc1TUVha0pTaVFOcmZuWVdhTEh5REpqODNEUXM1emJSTVJndFlCU0M2Zl95MFZuWGZDMGljUk5BeW40WGEzV1p4SUlMNURfclA4ckhfUHdlcVFmc2Z0TmVyNWNqbGxLVHlBa2Q0MVhNV0pJV3haOElJbGRBSnlMcmxQV1V5VFdkQnVxdEpIVDQ4M1p6VXhDZlNTRUJiUmZhNGR2NUNHcWxwN2gwS0lFZw?oc=5",
+    "summary": "\ud83d\udc36 Playful & Loyal Dogs Ready for Adoption in Bowling Green NewsBreak: Local News & Alerts",
+    "published": "2026-12-08T11:40:41+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Eight Sleep",
+    "source_type": "rss",
+    "title": "Use It or Lose It. This Tri Gear Qualifies for HSA and FSA Accounts - Triathlete",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jLWxwallvSldiTEpvc2ZqVktpdlJqQ2tER2l3Nk5lUWJJeGhnZjR5MmsxaHdCdGhyWnY5YlNOY05COWtDVzhFQjFxUG8ySU9yVTRDbUJ5NU1ERURxU0VaanEzLU1Ka25VdUdEQ2ZLYktEZw?oc=5",
+    "summary": "Use It or Lose It. This Tri Gear Qualifies for HSA and FSA Accounts Triathlete",
+    "published": "2026-12-08T13:10:23+00:00",
+    "brand": "Eight Sleep",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "Anupamaa Writer Explains The Thought Behind The Viral Gen Z Lingo Scene - NDTV",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS0VPcXNFeTN0Wmk2V3FTNTdqM0NWWmxCNEM4LVNrcGduX19OZ3ZPX00tOVd4Ym1MWDdheHJQTWtVaGJ6TUFDNXZhZHFUUkVBQXVBTjdKb282dEY5d3JkVFYzckxwUnl3bkQ3VjVNa0hqX1RmZEtzTjlDajE3NHZEdWJ3SXdXbmVidVdXV1NPdXk3MHVQV0c0dnFzWl9ORmpiS0k0RXA0UU5kX05uVi1YN2M4OEFQUdIBvgFBVV95cUxOamcxWHNCbnFGRGdNS2s5aGdEZXZpUnFEcGdtNDM0MVNMa0VYQzJMVG5HbjE0cm85UjNsOXA5UmxSV1UzQW1ISGE3aE03TFVCQ0NRaGRSQzJRY2h4WklUZlBPMklDU3I2ZllsVHFBTUM1eHpZX3ZoMEQ1YVdaRjBKUldYWlVhOUFZZUJlQXpydHBrdjUtN2hBUUZ1VTVkbEg0RFIwbUc3V2dpcHFDWDlhSldxWTJ0V2ZqcHhtNG93?oc=5",
+    "summary": "Anupamaa Writer Explains The Thought Behind The Viral Gen Z Lingo Scene NDTV",
+    "published": "2026-12-08T14:27:10+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": [
+      "Lingo"
+    ]
+  },
+  {
+    "source": "Brand: Bryan Johnson",
+    "source_type": "rss",
+    "title": "Andy Galpin Teaches Bryan Johnson the Free, At-Home Exercise He Says Builds Speed, Endurance, Posture, and Strength (It Takes Almost No Space) - BoxLife Magazine",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53Z0ZiVnhVNGJ0X0NpQlJJWXNic1NBNmxHYUZmVnQ5TFZQNUdKR3FpWDhKUjVsNTlycUdxNFBfNUFObDlQUEpFOGlDU1dRSW1DeHhWU2dWUjQtbWlYZ3c5THBLYmR1d0lyNDRqOW0ydWdscGRZTHlMcFEwdw?oc=5",
+    "summary": "Andy Galpin Teaches Bryan Johnson the Free, At-Home Exercise He Says Builds Speed, Endurance, Posture, and Strength (It Takes Almost No Space) BoxLife Magazine",
+    "published": "2026-12-08T14:40:46+00:00",
+    "brand": "Bryan Johnson",
+    "score": 2,
+    "matched": [
+      "Bryan Johnson"
+    ]
+  },
+  {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "Uber Says It Has A 'Superpower' To Boost EV Charging Growth - InsideEVs",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55ZnVFb2oyTzlTRlBCN1hmclR2NXNoOTBlVUZsMGdQVHo1RDBMX1BBdlh2ejBVZEtDZlhCdEpUNDN4eG4tZ3A0Z3RJZ0NvV2NUTFFTLWN0ZTVzWHBVa1dLVVN1aU9OV01MTXNGVjFyYWVvNHA2WDhzaQ?oc=5",
+    "summary": "Uber Says It Has A 'Superpower' To Boost EV Charging Growth InsideEVs",
+    "published": "2026-12-08T14:56:23+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
+    ]
+  },
+  {
+    "source": "Brand: Function Health",
+    "source_type": "rss",
+    "title": "5 Wellness Startups Changing the Future: The $6.8 Trillion Industry Bigger Than Pharma - Newsd.in",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd3VvRWJzX0EwZDlERFcxbDE1RGUyUkx2Y25mMm1KeDJ5XzlBWnFrSGl4NTVfUWdiMVJfS290aDVpYXpEVmx0YVNHWTExT0dacmpjeHlqR0xXSnkwQ1ladURsTFZGMEdSMmV6bzhYc2ROZ0RfWHRrWWdJR0NLclp3VmhGbjVwX1Y1dlpwQVFDZ2gycURwMUwtaW52dm50M29ZNnFRV1BJcWU3Z9IBqgFBVV95cUxNd3VvRWJzX0EwZDlERFcxbDE1RGUyUkx2Y25mMm1KeDJ5XzlBWnFrSGl4NTVfUWdiMVJfS290aDVpYXpEVmx0YVNHWTExT0dacmpjeHlqR0xXSnkwQ1ladURsTFZGMEdSMmV6bzhYc2ROZ0RfWHRrWWdJR0NLclp3VmhGbjVwX1Y1dlpwQVFDZ2gycURwMUwtaW52dm50M29ZNnFRV1BJcWU3Zw?oc=5",
+    "summary": "5 Wellness Startups Changing the Future: The $6.8 Trillion Industry Bigger Than Pharma Newsd.in",
+    "published": "2026-12-08T14:58:53+00:00",
+    "brand": "Function Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "Hal Steinbrenner's salary cap push should elicit rage from the most loyal Yankees fans - Yanks Go Yard",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3NVaTV3Q2tEaWVqU3lReThpbXJ3N3B0UnNNcFpJWjRwMTdkVzFUSEtxWTJiSFJ3QnVaX1NiYzJnM2g5dkVtNVhJem1ORzhKb1dhbUxVNDRGSW1mSkEzV0Roblh6MzcyckN3UDlQbUJDcHRfWXFqX2lPWWRjZVdqWGpKM25LcExQSHJUMU16bzFmYl9vNWtFcFcwQzF4ZDlxQ080QUhWTEdUNHRhNks0?oc=5",
+    "summary": "Hal Steinbrenner's salary cap push should elicit rage from the most loyal Yankees fans Yanks Go Yard",
+    "published": "2026-12-08T15:58:00+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "Steph Curry\u2019s secret superpower: He\u2019s great at being injured - The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYncxNHBHM1FSU09rbC1JZXRQVU1STGgwS1Njay1lcTAzUVlsd25uVjdqYlkzRmZMVDR6TFY0LVlBTk9objdxc3hibXpISUdydDRCZDFaTUNlTVluX2tjRER1MloyemFnbXJLaW1rZEIwWTEzUWgwTGV4Rkd6eDhjQTdGUVFiRTRMUWdWUE94RVRWZTJCU2NtaERyYw?oc=5",
+    "summary": "Steph Curry\u2019s secret superpower: He\u2019s great at being injured The New York Times",
+    "published": "2026-12-08T16:16:07+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
+    ]
+  },
+  {
+    "source": "Brand: Don't Die",
+    "source_type": "rss",
+    "title": "15 Best Sci-Fi Movies Of 2026 - Looper",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xbUQ0Z1Nud2pHdDNLaC05Z0p2bUJsUGJPYmhzcUk1ampmVm9wS1paOHNiT25GOTM2SlNVU29zUFJoRXIxWFlsVFJZVHNQUEdDeXpmYjl3MzA2TGhiMHh5QzlvZUFwVmVvV1E?oc=5",
+    "summary": "15 Best Sci-Fi Movies Of 2026 Looper",
+    "published": "2026-12-08T16:21:06+00:00",
+    "brand": "Don't Die",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Oura",
+    "source_type": "rss",
+    "title": "Oura patent takes aim at the smart ring sizing problem - Gadgets & Wearables",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakdDdWZQb0d2TGptV05UeTdtU3BJTHMyeHlXT2l2SEVoRG9OT2J1SEQxU0RYLV9WaGNxbXdFbDF2T3YwTmdmaHV3dk5QZUctZm5WbDRQd2pOaGZZbU16OWRZdFhmT1dMMFVWVlZFNUMySV9QNnFnQXRoN1daTkxmd0lycHlOYkF3Nkk2bg?oc=5",
+    "summary": "Oura patent takes aim at the smart ring sizing problem Gadgets & Wearables",
+    "published": "2026-12-08T17:03:03+00:00",
+    "brand": "Oura",
+    "score": 2,
+    "matched": [
+      "Oura"
+    ]
+  },
+  {
+    "source": "Brand: Oura",
+    "source_type": "rss",
+    "title": "Five9 to Acquire Level AI | Oura to Acquire Counsel Health - Healthcare IT Today",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnk3TXk4bTZoV0VreFd5R2pqWGhtWVFpVURkcF93cU1vOTExN2hjRGVCYUhYYjl5MXlJbFdSYVE1NWJibk02b0NITDdKdDBJQ2lRb2VQVXBNZ19vN1hobld4R1c3Z3VzbDkza21BMkR0RDhuOV9IZml0Z1JJOXVCVmdmekVBMzUySUNvTDh4Q0pqODdSU2QtYU45VHNOdWdJYnNIRQ?oc=5",
+    "summary": "Five9 to Acquire Level AI | Oura to Acquire Counsel Health Healthcare IT Today",
+    "published": "2026-12-08T17:03:21+00:00",
+    "brand": "Oura",
+    "score": 2,
+    "matched": [
+      "Oura"
+    ]
+  },
+  {
+    "source": "Brand: Lingo",
+    "source_type": "rss",
+    "title": "FDA classifies Abbott FreeStyle Libre 3 and Lingo app recall affecting 1.84M downloads as Class I - MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVZxU0dweklhckxaY2dwVzIxend4Tm0xc3dVeldfVktDRjU3MkNPaUdhT0xTcmlCNVZBa1hMMDhHQVNZb1ZVczBVcE1mT2NyN3hDV2kyaG1DbS1kX3RQSGNfZVRwX256a09TWURoYW16eUZuUUp3aldVcGFxa2JkdkhCNjhsSUZQWVhlOG0zb0EtWGI0ZmpNbkRVQjRJWEJ0X256QWlBNXVoTnZKclRMclIyc2RJS1NG?oc=5",
+    "summary": "FDA classifies Abbott FreeStyle Libre 3 and Lingo app recall affecting 1.84M downloads as Class I MLQ.ai",
+    "published": "2026-12-08T17:26:15+00:00",
+    "brand": "Lingo",
+    "score": 2,
+    "matched": [
+      "Lingo"
+    ]
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "WHOOP unveils AI-powered strength training technology - Well Nation",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDQwdzlNX0U3STQwcEkycGZKbEd0eW9ZSUhIbmVqSmt4WFFCQjJOaFRsLTRiQTUxS1VRVnJUOERNbWJqcFJjOVlfYkQ4WWNtN21xeGJvbmpUeWk3VGVtanY2RmZwRGpXTXNQczZ0cHJSbjJkbThZQUNpNGZ4Uk8zelNad1pKRFV1bVp4RURyU0VMb1BhM1NN?oc=5",
+    "summary": "WHOOP unveils AI-powered strength training technology Well Nation",
+    "published": "2026-12-08T18:04:25+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
+    "source": "Brand: Eight Sleep",
+    "source_type": "rss",
+    "title": "Need Better Sleep This Winter? Get Up To $400 Off The Eight Sleep Pod 6 With Code \u2018BROBIBLE\u2019 - NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc19UTDNyZG4xVGVTN0RIbTg4M21Wb01PY3g1d2VmQlpyanBCOU9ILS1DM0dnN1VYa0dYM3U2azNsTnNTWWdNbHFNajV1d1NJaDYzUThKY0d1aHBzT3J5RWhpQkRDdFZ3NEp6WFdFWDd2UDdpV0gzQjlCS1R0ci1CSkp1Y2dpa1oyTzRNbk9BMURrem1FU0N0ekE4cmlJSGFJc1MxaTVYbTUwcUFrbUJma0RGU0VWQ3VkS1I5MnZmcHYzUThidFFyeTRXYnVuSV8zeUFVRlZ2aEFQeU10?oc=5",
+    "summary": "Need Better Sleep This Winter? Get Up To $400 Off The Eight Sleep Pod 6 With Code \u2018BROBIBLE\u2019 NewsBreak: Local News & Alerts",
+    "published": "2026-12-08T18:14:49+00:00",
+    "brand": "Eight Sleep",
+    "score": 2,
+    "matched": [
+      "Eight Sleep"
+    ]
+  },
+  {
+    "source": "Brand: Superpower",
+    "source_type": "rss",
+    "title": "Watch Jung Kook Open Up About BTS Tour Activities & Reveal His Dream Superpower - Billboard",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOanR6N1BGbmNkdm1Ha0NWR3ZfS0RnYjdITlZQdkdvX3VraWdHaU5BQkdxaGFWMkxGd29NMnU5dC1FQ1RiTlZXV19wS0NRbmpsLTFYWHBXX3FPRjZfdF9MN1ItOC03RjVuWjU3YnRPakVKMEYwMm5jMWJraDh1eXdWYmNucG9XVW5aNm5fYzhUc21ubV9HRnVVdm9uWmh0SEh5aEFDUFlPdWhwcUFk?oc=5",
+    "summary": "Watch Jung Kook Open Up About BTS Tour Activities & Reveal His Dream Superpower Billboard",
+    "published": "2026-12-08T18:48:50+00:00",
+    "brand": "Superpower",
+    "score": 2,
+    "matched": [
+      "Superpower"
+    ]
+  },
+  {
+    "source": "Brand: Loyal",
+    "source_type": "rss",
+    "title": "Ian Garry dismisses talk of UFC tensions: 'There is nobody more loyal' - Sherdog",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUFVRV95bFdSdzBzVWFxdEx0VXhFbU1acC1lRWpfRHotWUw5R093bXFJdXJlSmVoOGItZXFwbU5SclJwbmpIaGVrcVNZUl9jOGVIN1p2Z3NhOGNSallWbnFJUldySFNkUWNCQm82SHI2ZzdJVldqTkRMVVh2eTIyeXRYazhQdjkzekVLTEdNMmJpZGFXSThvc18xaXQ5ZGxtQlUydHhNWklsQldk0gGyAUFVX3lxTFA4MmhxUGo1d2RkTnJ4SjhmdUNuUFpvZmlsZ1pvaWdHMlpCczliV3QyNXJjbzdsLWh6TDI2ZGtkeE9oblBPRll2WkdOcFU3UzNrdktSUGw2VUl0Z2tJcmxnTkVYODh1ZVNPQ1BaX19jVUFlOFF3TGNSUEstYnRqV0kwMW1VeEZEUW9KRFgzUVdLbFJJZG5nVWdGa05QZ0V6Qjg1UnNaaGQ2d2dENDJxMUhKN1E?oc=5",
+    "summary": "Ian Garry dismisses talk of UFC tensions: 'There is nobody more loyal' Sherdog",
+    "published": "2026-12-08T18:51:24+00:00",
+    "brand": "Loyal",
+    "score": 2,
+    "matched": [
+      "Loyal"
+    ]
+  },
+  {
+    "source": "Brand: Levels Health",
+    "source_type": "rss",
+    "title": "Virginia Flu Activity Stays High as Other Viruses Ease - Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelNOVUdzOUpKeVBTY09FdjN3cXFxOHEzb3FlbnVYYU9fT3pWOFZKZ21NSzQxaUQ4YXN0ZFg5d0FRUkZJZmFBZEFkc1pGT0t5blRxaE44a2o0VU1mc0gzSUtwcHZTSlFQUW1UQThiY1R1MFNnM0psOXctQlZmQTdNbFFGWkUxZjA?oc=5",
+    "summary": "Virginia Flu Activity Stays High as Other Viruses Ease Wisevoter",
+    "published": "2026-12-08T19:17:00+00:00",
+    "brand": "Levels Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Novos",
+    "source_type": "rss",
+    "title": "Nubank testa novos produtos, incluindo cons\u00f3rcios e m\u00e1quina de pagamentos - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIR3Jpb09BaHN4SWJtb1FuM3Q1WDZZek8tUWRCa1NDQkhYYVRpX3l2MXJIbjEzWEhFcWxsN2hkaktiOFR4Y21sRXJYcTlSVWItWDFNUnpuRDhwdzAtb2hCZHpYaXQyNlFseW9BclBTZVVQeDBlYU9KcQ?oc=5",
+    "summary": "Nubank testa novos produtos, incluindo cons\u00f3rcios e m\u00e1quina de pagamentos TradingView",
+    "published": "2026-12-08T19:39:07+00:00",
+    "brand": "Novos",
+    "score": 2,
+    "matched": [
+      "Novos"
+    ]
+  },
+  {
+    "source": "Brand: Bryan Johnson",
+    "source_type": "rss",
+    "title": "Why a nerve running from brain to gut is turning up in wellness ads - NationalWorld",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEpIc0hUN3JJMWp0WnRBdDZ4Z3VrQU14bS1PZFhLcUlTMmR5QVBJQlFHQVRRV3NYX0RuNFZOWjljdXlCTFZGWWt4WEx3SHNwdmNGRm40R1JnZ29NcHpUVWRtNGltUE45TjNjVUNGNEJBV0hqYVNqMG1iS2hrQzJtajVRMEFWWktkdjF6UEwwSTQ5bFdqWm01VXNuRGpXWFZpUWlv?oc=5",
+    "summary": "Why a nerve running from brain to gut is turning up in wellness ads NationalWorld",
+    "published": "2026-12-08T19:45:57+00:00",
+    "brand": "Bryan Johnson",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Whoop",
+    "source_type": "rss",
+    "title": "WHOOP\u2019s 2026 recap reveals how over 3 million users slept, trained, and recovered - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnVUowTjBDZHQ5b1Q0UnlCUHdlNDBENlFBT1hkTVl6ZGpZT3l2SkpjRVVNNFhDRDZ3M3kzSUxOVnpidnJyNmpuU2xiYlRSSkpPVUtQT0xhcml3YnEycFIyZ2I1MjFrOGNUNjlpbFhyOHY1OHlpUmc?oc=5",
+    "summary": "WHOOP\u2019s 2026 recap reveals how over 3 million users slept, trained, and recovered Android Authority",
+    "published": "2026-12-08T19:55:00+00:00",
+    "brand": "Whoop",
+    "score": 2,
+    "matched": [
+      "Whoop"
+    ]
+  },
+  {
+    "source": "Brand: Don't Die",
+    "source_type": "rss",
+    "title": "Lafayette veterans honor lives lost in Pearl Harbor 85 years later - WLFI",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaW9uNmFnTVB6dlcwSnU5UmJodDVqTUhrTG5zVXU5bUZ2ckNaMHV2ZS1ZbVZZbUNYMG1sWkU4b2VJZDhLUC12OG5NN0tnTHMyUE9CekFZZWJoYnAyeTNON25xMnl2Umhxb09iTS1NX29IN21tbnZxbkxteFMySnBEY2RyR0szUnBvaDJPdnRmUGQ5MHN5VnpSLUtUUmjSAbABQVVfeXFMTnRZZ1hLWDdIRENTQmVtYnBYREJ5N1JrX0N5c2tqZkdObHJQamRJZktDT2s2T3dYRFVrSWlPZlNDdi1uVFMxZFZTQVQwdjdKcXRrWVdvaGF4ekc3QVpxcTllSDI5OEZMam45UmNXSnBuMUZTbUdyQVV5blhnYmVmcjJUWTF4N1VmWk5aRjZ2Ym01dmViY041R2RNYzk0aTNnMUF2QXpxX1c5eDF1TkVSMGQ?oc=5",
+    "summary": "Lafayette veterans honor lives lost in Pearl Harbor 85 years later WLFI",
+    "published": "2026-12-08T19:57:00+00:00",
+    "brand": "Don't Die",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Function Health",
+    "source_type": "rss",
+    "title": "Cow-Calf Corner Mark Johnson: Fetal Programming in Beef Cattle - Oklahoma Farm Report",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DOVg2eDZ6ckZfdDFzUGJLRzltcDBVV01sNEp3eXcyRmliTzFQVVRLOHRQX1g4YW1qZ2JkclY3TXBYbEo1WG1LQjVJcEl3ZkxDOENNemhmMFp6eU1XM253?oc=5",
+    "summary": "Cow-Calf Corner Mark Johnson: Fetal Programming in Beef Cattle Oklahoma Farm Report",
+    "published": "2026-12-08T20:14:38+00:00",
+    "brand": "Function Health",
+    "score": 2,
+    "matched": []
+  },
+  {
+    "source": "Brand: Neko Health",
+    "source_type": "rss",
+    "title": "What Is Neko Health? The $499 Health Scan Attracting Celebrities Like Alix Earle, David Grutman, and Ivanka Trump - Parade Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ycDRSYTZudmlkUzRoZ25RQUR1WVlsc0F6elI4aGpuNm1NaE5Mc2xHWWlnOFhZVDl5OE9INmJJNXZ6LTBiYUhxR2VuS0NTMVZvV3dlREp3?oc=5",
+    "summary": "What Is Neko Health? The $499 Health Scan Attracting Celebrities Like Alix Earle, David Grutman, and Ivanka Trump Parade Magazine",
+    "published": "2026-12-08T20:56:58+00:00",
+    "brand": "Neko Health",
+    "score": 2,
+    "matched": [
+      "Neko Health"
+    ]
+  },
+  {
+    "source": "Brand: Eight Sleep",
+    "source_type": "rss",
+    "title": "This Founder Flew Cross-Country to Hand-Deliver a Product\u2014And Sparked \"Seven-Figure Sales Days\" - Inc.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0RqRHRuMU5KQnJ0cEUyQVRpdHVabkhXSjVyOXN5QzJfYUd3OTk2T0N3UDM2U19lM3dzRkZLbmFtNVBwWlk5OWJVdmZJMmdHOW9hZVdPZmZmQU9DSXJmbkI4dmpiUUlVcDAzdlhVOER3VzAyTzZxem5zc1RWNnJBcVhaR0pUM1BaQWZNV0MtR1dVUmdYaVM0eEoxR2xjRS1WcTNjQ0xkRXpZTzQ?oc=5",
+    "summary": "This Founder Flew Cross-Country to Hand-Deliver a Product\u2014And Sparked \"Seven-Figure Sales Days\" Inc.com",
+    "published": "2026-12-08T21:05:25+00:00",
+    "brand": "Eight Sleep",
     "score": 2,
     "matched": []
   }
